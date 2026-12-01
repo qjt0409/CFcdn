@@ -1,0 +1,1002 @@
+{
+  "updated_at_beijing": "2026-12-02_01:18",
+  "ipv4_unique": 1706,
+  "ipv6_unique": 70,
+  "domains_unique": 68673,
+  "all_total": 70449,
+  "proxy_ipv4_unique": 1029,
+  "categories": {
+    "ali": {
+      "ipv4": 488,
+      "ipv6": 0
+    },
+    "edg": {
+      "ipv4": 40,
+      "ipv6": 0
+    },
+    "gc": {
+      "ipv4": 10,
+      "ipv6": 0
+    },
+    "warp": {
+      "ipv4": 2049,
+      "ipv6": 0
+    },
+    "cfull": {
+      "ipv4": 15,
+      "ipv6": 0
+    }
+  },
+  "cidr_ipv4": 112,
+  "cidr_ipv6": 103,
+  "regions": {
+    "AE": 1,
+    "AT": 10,
+    "AU": 12,
+    "BR": 4,
+    "CA": 10,
+    "CH": 10,
+    "CN": 4,
+    "DE": 120,
+    "DK": 10,
+    "ES": 10,
+    "FI": 11,
+    "FR": 13,
+    "GB": 21,
+    "HK": 105,
+    "IE": 5,
+    "IN": 18,
+    "IT": 10,
+    "JP": 136,
+    "KR": 79,
+    "KZ": 10,
+    "MY": 13,
+    "NL": 74,
+    "NO": 1,
+    "PH": 1,
+    "PL": 10,
+    "RU": 14,
+    "SE": 12,
+    "SG": 213,
+    "TH": 7,
+    "TR": 10,
+    "TW": 35,
+    "UA": 3,
+    "US": 255,
+    "VN": 3
+  },
+  "sources_ok": 131,
+  "sources_total": 131,
+  "sources": {
+    "BestCFip-v4": {
+      "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 94
+      }
+    },
+    "BestCFip-v6": {
+      "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
+      "ok": true,
+      "found": {
+        "ipv6": 35
+      }
+    },
+    "Uouin": {
+      "url": "https://api.uouin.com/cloudflare.html",
+      "ok": true,
+      "found": {
+        "ipv4": 80
+      }
+    },
+    "ZXW-164746": {
+      "url": "https://ip.164746.xyz",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 1
+      }
+    },
+    "HaoGeGe": {
+      "url": "https://ip.haogege.xyz",
+      "ok": true,
+      "found": {
+        "domain": 2
+      }
+    },
+    "VPS789-API": {
+      "url": "https://vps789.com/openApi/cfIpApi",
+      "ok": true,
+      "found": {
+        "ipv4": 1
+      }
+    },
+    "WeTest-v4": {
+      "url": "https://www.wetest.vip/page/cloudflare/address_v4.html",
+      "ok": true,
+      "found": {
+        "ipv4": 15
+      }
+    },
+    "WeTest-v6": {
+      "url": "https://www.wetest.vip/page/cloudflare/address_v6.html",
+      "ok": true,
+      "found": {}
+    },
+    "CFYes-web": {
+      "url": "https://cf.090227.xyz/CloudFlareYes",
+      "ok": true,
+      "found": {
+        "domain": 13
+      }
+    },
+    "CMLiusss-ct": {
+      "url": "https://addressesapi.090227.xyz/ct",
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
+    },
+    "CMLiusss-cmcc-v6": {
+      "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
+      "ok": true,
+      "found": {
+        "ipv6": 6
+      }
+    },
+    "FaaS-CN": {
+      "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
+      "ok": true,
+      "found": {
+        "ipv4": 1
+      }
+    },
+    "IPDB-bestcfv4": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestCF/bestcfv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "IPDB-bestcfv6": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestCF/bestcfv6.txt",
+      "ok": true,
+      "found": {}
+    },
+    "IPDB-bestcf-api": {
+      "url": "https://ipdb.api.030101.xyz/?type=bestcf&country=true",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "IPDB-bestproxy-api": {
+      "url": "https://ipdb.api.030101.xyz/?type=bestproxy&country=true",
+      "ok": true,
+      "found": {
+        "ipv4": 117
+      }
+    },
+    "CFST-cidr4": {
+      "url": "https://raw.githubusercontent.com/XIU2/CloudflareSpeedTest/master/ip.txt",
+      "ok": true,
+      "found": {
+        "cidr": 25
+      }
+    },
+    "CFST-cidr6": {
+      "url": "https://raw.githubusercontent.com/XIU2/CloudflareSpeedTest/master/ipv6.txt",
+      "ok": true,
+      "found": {
+        "cidr": 97
+      }
+    },
+    "bestcf-cfyes-v4": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/cfyes/ipv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 17
+      }
+    },
+    "bestcf-cfyes-v6": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/cfyes/ipv6.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "ipv6": 15
+      }
+    },
+    "bestcf-cmliu": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/cmliu/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 34
+      }
+    },
+    "bestcf-cmliu2": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/cmliu2/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 17,
+        "domain": 19
+      }
+    },
+    "bestcf-lajiao": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/lajiao/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 131
+      }
+    },
+    "bestcf-lzj": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/lzj/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 46,
+        "ipv6": 6
+      }
+    },
+    "bestcf-luoli": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/luoli/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 33
+      }
+    },
+    "bestcf-moistr": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/moistr/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 29,
+        "domain": 3,
+        "ipv6": 6
+      }
+    },
+    "bestcf-kristi": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/kristi/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 37
+      }
+    },
+    "bestcf-uouin": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/uouin/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 42
+      }
+    },
+    "bestcf-yutian": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/yutian/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 52
+      }
+    },
+    "bestcf-ircf": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/ircf/ipv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 15
+      }
+    },
+    "bestcf-nirevil-v4": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/nirevil/ipv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 37
+      }
+    },
+    "bestcf-nirevil-v6": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/nirevil/ipv6.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "ipv6": 5
+      }
+    },
+    "bestcf-vvhan-v4": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vvhan/ipv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 32
+      }
+    },
+    "bestcf-vvhan-v6": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vvhan/ipv6.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "ipv6": 10
+      }
+    },
+    "bestcf-wetest": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/wetest/ipv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 17
+      }
+    },
+    "bestcf-xinyitang3": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/xinyitang3/ipv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 19
+      }
+    },
+    "bestcf-zhixuan": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/zhixuanwang/ipv4-onlyip.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 1
+      }
+    },
+    "bestcf-entryip": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/entryip/50.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 52
+      }
+    },
+    "bestcf-vps789-top100": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vps789/top100.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 100
+      }
+    },
+    "bestcf-gslege": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/Cfxyz.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-gslege-US@US": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/US.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 22
+      }
+    },
+    "bestcf-gslege-SG@SG": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/SG.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 22
+      }
+    },
+    "bestcf-gslege-JP@JP": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/JP.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 21
+      }
+    },
+    "bestcf-gslege-DE@DE": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/DE.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 22
+      }
+    },
+    "bestcf-gslege-NL@NL": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/NL.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 20
+      }
+    },
+    "bestcf-s5gy": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 110
+      }
+    },
+    "bestcf-s5gy-HK@HK": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/hk.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 21
+      }
+    },
+    "bestcf-s5gy-SG@SG": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/sg.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 28
+      }
+    },
+    "bestcf-s5gy-JP@JP": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/jp.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 20
+      }
+    },
+    "bestcf-s5gy-KR@KR": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/kr.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 23
+      }
+    },
+    "bestcf-s5gy-TW@TW": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/tw.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 5
+      }
+    },
+    "bestcf-s5gy-US@US": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/us.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 23
+      }
+    },
+    "bestcf-tiancheng": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 72,
+        "domain": 4
+      }
+    },
+    "bestcf-tiancheng-HK@HK": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/hk.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng-SG@SG": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/sg.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng-JP@JP": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/jp.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng-KR@KR": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/kr.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng-TW@TW": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/tw.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng-US@US": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/us.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng2": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 70
+      }
+    },
+    "bestcf-tiancheng3": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng3/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 62
+      }
+    },
+    "MJZ-unicom": {
+      "url": "https://cf.junzhen.qzz.io/best_ips.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "MJZ-telecom": {
+      "url": "https://cf.junzhen.qzz.io/best_ips_bj.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 27
+      }
+    },
+    "SS-mobile": {
+      "url": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/best_ips.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 40
+      }
+    },
+    "LZ-telecom": {
+      "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/best_ips.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 3
+      }
+    },
+    "LZ-unicom": {
+      "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 13
+      }
+    },
+    "Yuanxiawan": {
+      "url": "https://raw.githubusercontent.com/yuanxiawan/cfipv4db/main/cfip.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 15
+      }
+    },
+    "CM3-addressesapi": {
+      "url": "https://raw.githubusercontent.com/cmliu/WorkerVless2sub/main/addressesapi.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 4
+      }
+    },
+    "LancelotRar": {
+      "url": "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/main/best-cf-ip-scanned-top100.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 100
+      }
+    },
+    "JieChaoCC": {
+      "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
+    },
+    "Ahang": {
+      "url": "https://raw.githubusercontent.com/ahang39/router/main/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "Einsitang": {
+      "url": "https://raw.githubusercontent.com/einsitang/my-fast-cf-ip/master/fastips.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 20
+      }
+    },
+    "Hubbylei": {
+      "url": "https://raw.githubusercontent.com/hubbylei/bestcf/main/bestcf.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "Tiancheng4-wetest": {
+      "url": "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/main/wetest-cloudflare-v4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 75
+      }
+    },
+    "IPDB-root-bestcf": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/bestcf.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 15
+      }
+    },
+    "IPDB-csv-v4": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestCF/ipv4.csv",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "IPDB-csv-v6": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestCF/ipv6.csv",
+      "ok": true,
+      "found": {}
+    },
+    "IPDB-cfv4-api": {
+      "url": "https://ipdb.api.030101.xyz/?type=cfv4&country=true",
+      "ok": true,
+      "found": {
+        "ipv4": 15
+      }
+    },
+    "IPDB-cfv6-api": {
+      "url": "https://ipdb.api.030101.xyz/?type=cfv6&country=true",
+      "ok": true,
+      "found": {
+        "cidr": 7
+      }
+    },
+    "IPDB-ali": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestAli/bestaliv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "IPDB-ali-csv": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestAli/aliv4.csv",
+      "ok": true,
+      "found": {
+        "ipv4": 488
+      }
+    },
+    "IPDB-edg": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestEDG/bestedgv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "IPDB-edg-csv": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestEDG/ipv4.csv",
+      "ok": true,
+      "found": {
+        "ipv4": 40
+      }
+    },
+    "IPDB-gc-v4": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/bestgcv4.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "IPDB-gc-v6": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/bestgcv6.txt",
+      "ok": true,
+      "found": {}
+    },
+    "IPDB-gc-csv-v4": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/gcv4.csv",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "IPDB-gc-csv-v6": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/gcv6.csv",
+      "ok": true,
+      "found": {}
+    },
+    "IPDB-proxy-country": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/bestproxy%26country.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 117
+      }
+    },
+    "IPDB-proxy-file": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/bestproxy.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "IPDB-proxy-list": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 723
+      }
+    },
+    "IPDB-proxy-csv": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.csv",
+      "ok": true,
+      "found": {
+        "ipv4": 117
+      }
+    },
+    "IPDB-root-bestproxy": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/bestproxy.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 1
+      }
+    },
+    "IPDB-root-proxy": {
+      "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/proxy.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 372
+      }
+    },
+    "CF-official-ips-v4": {
+      "url": "https://www.cloudflare.com/ips-v4",
+      "ok": true,
+      "found": {
+        "cidr": 15
+      }
+    },
+    "CF-official-ips-v6": {
+      "url": "https://www.cloudflare.com/ips-v6",
+      "ok": true,
+      "found": {
+        "cidr": 7
+      }
+    },
+    "bestcf-vps789-top10": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vps789/top10.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 10
+      }
+    },
+    "bestcf-vps789-top20": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vps789/top20.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 20
+      }
+    },
+    "bestcf-vps789-top50": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vps789/top50.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 50
+      }
+    },
+    "bestcf-s5gy-mini": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/mini.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 30
+      }
+    },
+    "bestcf-tiancheng-mini": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/mini.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 23,
+        "domain": 4
+      }
+    },
+    "bestcf-tiancheng2-mini": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/mini.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 37
+      }
+    },
+    "bestcf-tiancheng2-HK@HK": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/hk.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng2-SG@SG": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/sg.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng2-US@US": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/us.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
+    },
+    "bestcf-tiancheng3-mini": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng3/mini.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 32
+      }
+    },
+    "bestcf-random-region-mix": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 260
+      }
+    },
+    "bestcf-random-region-mix2": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix2.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 436
+      }
+    },
+    "bestcf-warp-masque-443": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MASQUE-IPs-443.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2048
+      }
+    },
+    "bestcf-warp-masque-8443": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MASQUE-IPs-8443.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2048
+      }
+    },
+    "bestcf-warp-mini": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MINI.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
+    },
+    "bestcf-warp-mini-443": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MINI-443.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10,
+        "domain": 1
+      }
+    },
+    "bestcf-warp-mini-8443": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MINI-8443.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 10,
+        "domain": 1
+      }
+    },
+    "bestcf-cidr-all": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/all.txt",
+      "ok": true,
+      "found": {
+        "cidr": 18
+      }
+    },
+    "bestcf-cidr-core": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/core.txt",
+      "ok": true,
+      "found": {
+        "cidr": 4
+      }
+    },
+    "bestcf-cidr-highbw": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/high-bandwidth.txt",
+      "ok": true,
+      "found": {
+        "cidr": 4
+      }
+    },
+    "bestcf-cidr-lowblock": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/low-blocking.txt",
+      "ok": true,
+      "found": {
+        "cidr": 5
+      }
+    },
+    "bestcf-cidr-lowlat": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/low-latency.txt",
+      "ok": true,
+      "found": {
+        "cidr": 5
+      }
+    },
+    "bestcf-cidr-success": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/success.txt",
+      "ok": true,
+      "found": {
+        "cidr": 74
+      }
+    },
+    "bestcf-cidr-warp": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/WARP-MASQUE-CIDRs.txt",
+      "ok": true,
+      "found": {}
+    },
+    "domain-checked": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/Domain-Checked.txt",
+      "ok": true,
+      "found": {
+        "domain": 68058
+      }
+    },
+    "domain-all": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 6,
+        "domain": 78
+      }
+    },
+    "domain-mini": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/mini.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 4,
+        "domain": 12
+      }
+    },
+    "domain-asia": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/Domain-Asia.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 83
+      }
+    },
+    "domain-top": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/Domain-TOP.txt",
+      "ok": true,
+      "found": {
+        "domain": 305
+      }
+    },
+    "domain-ai-vps789": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/Domain-AI-VPS789.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 100
+      }
+    },
+    "domain-ygkkk": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/ygkkk/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 13
+      }
+    },
+    "domain-qms": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/qms/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 7
+      }
+    },
+    "domain-senflare": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/senflare/all.txt",
+      "ok": true,
+      "found": {
+        "domain": 4
+      }
+    },
+    "domain-wuya": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/wuya/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 43
+      }
+    },
+    "domain-ircf": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/ircf/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 30
+      }
+    },
+    "domain-fiatnorm": {
+      "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/fiatnorm/all.txt",
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 2
+      }
+    }
+  }
+}
