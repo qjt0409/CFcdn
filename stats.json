@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-02_01:40",
-  "ipv4_unique": 1723,
-  "ipv6_unique": 68,
+  "updated_at_beijing": "2026-12-02_23:06",
+  "ipv4_unique": 1730,
+  "ipv6_unique": 75,
   "domains_unique": 68673,
-  "all_total": 70464,
+  "all_total": 70478,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -30,39 +30,38 @@
   "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
-    "AE": 1,
     "AT": 10,
-    "AU": 12,
+    "AU": 16,
     "BR": 4,
     "CA": 10,
     "CH": 10,
     "CN": 4,
-    "DE": 120,
-    "DK": 11,
+    "DE": 131,
+    "DK": 10,
     "ES": 10,
     "FI": 11,
     "FR": 13,
-    "GB": 20,
-    "HK": 105,
+    "GB": 21,
+    "HK": 104,
     "IE": 5,
-    "IN": 19,
+    "IN": 17,
     "IT": 10,
     "JP": 136,
-    "KR": 79,
+    "KR": 80,
     "KZ": 10,
-    "MY": 13,
-    "NL": 75,
+    "MY": 11,
+    "NL": 84,
     "NO": 1,
     "PH": 1,
     "PL": 10,
     "RU": 14,
     "SE": 12,
-    "SG": 215,
+    "SG": 214,
     "TH": 7,
     "TR": 10,
     "TW": 35,
     "UA": 3,
-    "US": 255,
+    "US": 241,
     "VN": 3
   },
   "sources_ok": 131,
@@ -72,14 +71,14 @@
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 94
+        "ipv4": 96
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 35
+        "ipv6": 41
       }
     },
     "Uouin": {
@@ -174,7 +173,7 @@
       "url": "https://ipdb.api.030101.xyz/?type=bestproxy&country=true",
       "ok": true,
       "found": {
-        "ipv4": 117
+        "ipv4": 116
       }
     },
     "CFST-cidr4": {
@@ -519,7 +518,7 @@
       "url": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/best_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 40
+        "ipv4": 51
       }
     },
     "LZ-telecom": {
@@ -532,9 +531,7 @@
     "LZ-unicom": {
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
-      "found": {
-        "ipv4": 18
-      }
+      "found": {}
     },
     "Yuanxiawan": {
       "url": "https://raw.githubusercontent.com/yuanxiawan/cfipv4db/main/cfip.txt",
@@ -681,7 +678,7 @@
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/bestproxy%26country.txt",
       "ok": true,
       "found": {
-        "ipv4": 117
+        "ipv4": 116
       }
     },
     "IPDB-proxy-file": {
@@ -702,7 +699,7 @@
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.csv",
       "ok": true,
       "found": {
-        "ipv4": 117
+        "ipv4": 116
       }
     },
     "IPDB-root-bestproxy": {
