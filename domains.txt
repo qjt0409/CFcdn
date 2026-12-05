@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-05_18:39
+domain.list.updated.at#Upd2026-12-06_03:15
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -257,6 +257,7 @@ domain.list.updated.at#Upd2026-12-05_18:39
 12sports.gr:443
 12thblog.com:443
 12treasures.com:443
+131.youxuan.cf.090227.xyz:443
 131421520.xyz:443
 13145.net:443
 1320motorsports.com.au:443
@@ -1000,6 +1001,7 @@ domain.list.updated.at#Upd2026-12-05_18:39
 52th.net:443
 52tuishu.com:443
 52tvdy.com:443
+53.fs1.hubspotusercontent-na1.net:443
 53006561.com:443
 531292.com:443
 535bet.win:443
@@ -1812,6 +1814,7 @@ academiccourses.ng:443
 academicpositions.no:443
 academicpositions.se:443
 academie-sciences.fr:443
+academy.7shifts.com:443
 academymarvel.com:443
 acaeum.com:443
 acafor.com:443
@@ -4321,7 +4324,6 @@ api.navy:443
 api.net.au:443
 api.org.au:443
 api.stream:443
-api.uniapi.io:443
 api4trade.xyz:443
 api4web.com:443
 api66y.space:443
@@ -10073,7 +10075,6 @@ buildtheearth.net:443
 buildyourstax.com:443
 buildyourstore.ai:443
 builtbybit.com:443
-builtbybuffalo.com:443
 builtenvironmentplus.org:443
 builtinaustin.com:443
 builtincharlotte.com:443
@@ -11750,6 +11751,7 @@ cdn.2020111.xyz:443
 cdn.204910.best:443
 cdn.2158.cc:443
 cdn.262832.xyz:443
+cdn.2x.nz:443
 cdn.7zz.cn:443
 cdn.boutique:443
 cdn.cf.3666888.xyz:443
@@ -11790,6 +11792,7 @@ cdnforge.online:443
 cdngtc.com:443
 cdnhexagon.com:443
 cdnjs.com:443
+cdnjs.loli.net:443
 cdnjshosted.com:443
 cdnjunction.com:443
 cdnlat2animecen.com:443
@@ -12047,6 +12050,7 @@ cf.553314.xyz:443
 cf.777791.xyz:443
 cf.877771.xyz:443
 cf.877774.xyz:443
+cf.92555.xyz:443
 cf.cf.3666888.xyz:443
 cf.cloudflare.182682.xyz:443
 cf.com:443
@@ -12058,7 +12062,6 @@ cf.mubaiovo.top:443
 cf.qq.ms:443
 cf.tencentapp.cn:443
 cf.v8.longsays.com:443
-cf.vvhan.com:443
 cf.xreak.top:443
 cf1s.cf.3666888.xyz:443
 cfaebooks.com:443
@@ -12066,12 +12069,12 @@ cfah.org:443
 cfany.org:443
 cfbenchmarks.com:443
 cfcybernews.eu:443
+cfgo.timelate.com:443
 cfi-dev.tech:443
 cfi.trade:443
 cfif.org:443
 cfindustries.com:443
 cfip-ct.stoeaves.us.ci:443
-cfip.1323123.xyz:443
 cfm.co.nz:443
 cfm.com.pe:443
 cfmoto.com.au:443
@@ -12088,6 +12091,8 @@ cfvip.cf.3666888.xyz:443
 cfx-re.me:443
 cfx.co.id:443
 cfyhsfsjsg111.top:443
+cfyx.aliyun.20237737.xyz:443
+cfyx.dnspod.20237737.xyz:443
 cfyx.qdqqd.com:443
 cga.cw:443
 cgappliances.com:443
@@ -12506,7 +12511,6 @@ chimpone.com:443
 chimpout.com:443
 chimuadventures.com:443
 china-admissions.com:443
-china-mobile.cname.cloudflare.468123.xyz:443
 china-silicon-alloy.com:443
 china-steel-pipe.com:443
 china-telecom.cname.cloudflare.468123.xyz:443
@@ -13330,7 +13334,6 @@ cloudflare.idc.rocks:443
 cloudflare.net:443
 cloudflare.rainyfall.com:443
 cloudflare.seeck.cn:443
-cloudflare.tv:443
 cloudflarepreview.com:443
 cloudflaresso.com:443
 cloudflarestorage.com:443
@@ -13463,6 +13466,7 @@ cmc.ie:443
 cmcc.877774.xyz:443
 cmcc.cc.cd:443
 cmcc.cloudflare.seeck.cn:443
+cmcc.vvvv.ee:443
 cmcmotorsports.com:443
 cmco.com:443
 cmcss.net:443
@@ -13633,7 +13637,6 @@ codecombat.com:443
 codecrackers.net:443
 codedamn.com:443
 codedefeat.com:443
-codeforces.com:443
 codefresh.io:443
 codemc.io:443
 codenewsletter.ai:443
@@ -13657,7 +13660,6 @@ codetorch.net:443
 codewelgroup.com:443
 codewelribbon.com:443
 codex-for.me:443
-codexradar.com:443
 codezon.net:443
 codezup.com:443
 codigodelbonus.com:443
@@ -14233,6 +14235,7 @@ consorziobaias.com:443
 constantcaretechnology.com:443
 constiintaortodoxa.ro:443
 constitutingamerica.org:443
+constitution.congress.gov:443
 construct101.com:443
 constructfocus.com:443
 constructiondive.com:443
@@ -15636,6 +15639,7 @@ d9jt.com:443
 d9pro.com:443
 da-29598-tr.xyz:443
 da.gd:443
+da.mfa.gov.ua:443
 da0755.com:443
 da3mlg.com:443
 daai.tv:443
@@ -15965,6 +15969,7 @@ dasaran.am:443
 dasas-tiqy.site:443
 dasd.org:443
 dash-water.com:443
+dash.cloudflare.com:443
 dash.org:443
 dashboardfox.com:443
 dashboardsexcel.com:443
@@ -16145,7 +16150,6 @@ dayzsalauncher.com:443
 dazidian.net:443
 dazuma.us:443
 dazzle.com.bd:443
-db-ip.com:443
 db-link.in:443
 db.io:443
 db.lv:443
@@ -18013,6 +18017,7 @@ dovel.shop:443
 doverforge.com:443
 doversaddlery.com:443
 dowdlesports.com:443
+down.anycast.mom:443
 down2002.com:443
 down249.com:443
 down4soundshop.com:443
@@ -22969,6 +22974,7 @@ fmvitamin.com:443
 fmwfasteners.com:443
 fmworld.com:443
 fmx.im:443
+fn.130519.xyz:443
 fn1701.de:443
 fnbr.co:443
 fncam.com:443
@@ -23984,6 +23990,7 @@ funinexchange360.com:443
 funinstar.com:443
 funistan.com:443
 funitagamestudio.com:443
+funko.com:443
 funktified.com:443
 funky99.biz:443
 funkysimplicity.com:443
@@ -26432,6 +26439,7 @@ greetvape.co.uk:443
 grefc.org:443
 gregoryjewellers.com.au:443
 gregorypacks.co.kr:443
+greim.no:443
 grejfreak.dk:443
 grelly.uk:443
 grenadachronicle.com:443
@@ -27859,7 +27867,6 @@ helmeteps.com:443
 helmethouse.com:443
 heloa.app:443
 helopal.club:443
-help.kolet.com:443
 helpathome.com:443
 helpbet.com:443
 helpcrunch.com:443
@@ -29630,7 +29637,6 @@ i-newauto.com:443
 i-news.com.tw:443
 i-shot-it.com:443
 i-trade.biz:443
-i.loli.net:443
 i.pl:443
 i18n.codes:443
 i1l1.com:443
@@ -29813,6 +29819,7 @@ icons.com:443
 iconscout.com:443
 icontem.com:443
 icontinental.edu.pe:443
+icook.tw:443
 icorp.ro:443
 icorps.com:443
 icp.org:443
@@ -31255,8 +31262,6 @@ ip.classname:443
 ip.gs:443
 ip.guide:443
 ip.network:443
-ip.sb:443
-ip.skk.moe:443
 ip.textcontent:443
 ip234.in:443
 ipackagingbox.com:443
@@ -33298,6 +33303,7 @@ kinook.com:443
 kinootziv.com:443
 kinozal.guru:443
 kinozal.me:443
+kinsta.com:443
 kiora.co.nz:443
 kipa.co.il:443
 kipalohadamesmode.nl:443
@@ -33702,7 +33708,6 @@ kvmr.org:443
 kvraudio.com:443
 kwathabeng.co.za:443
 kwb.eu:443
-kwiat.com:443
 kwikgoal.com:443
 kwikkopy.com.au:443
 kwikpets.com:443
@@ -35825,7 +35830,6 @@ m-powered.ro:443
 m-techperformance.com:443
 m-translate.org.ua:443
 m.international:443
-m.iyf.tv:443
 m.mp:443
 m.ua:443
 m00nshot.com:443
@@ -38040,6 +38044,7 @@ midiabahia.com.br:443
 midiajur.com.br:443
 midiamax.com.br:443
 midillinoisrealtors.com:443
+midjourney.com:443
 midl.xyz:443
 midlandshonda.com:443
 midlandslotus.co.uk:443
@@ -39968,7 +39973,6 @@ my-surveys.com:443
 my-wifi.net:443
 my.bio:443
 my.club:443
-my.vultr.com:443
 my1337jog.run:443
 my18pass.com:443
 my3dhoodie.com:443
@@ -42274,6 +42278,7 @@ nova.cz:443
 nova.fr:443
 nova.rs:443
 nova.xyz:443
+nova21.cf.090227.xyz:443
 novabookmarks.win:443
 novabox.site:443
 novabrasilfm.com.br:443
@@ -42814,7 +42819,6 @@ observatoriog.com.br:443
 observerid.com:443
 observeriraq.net:443
 observerlocalnews.com:443
-obsidian.md:443
 oby-zor.online:443
 oc14b2is2.com:443
 ocalagazette.com:443
@@ -44540,7 +44544,6 @@ packlinq.de:443
 packlinq.fr:443
 packman.app:443
 packman.sg:443
-packtpub.com:443
 paco-home-rugs.com:443
 pacogames.com:443
 pacrat.org:443
@@ -46415,6 +46418,7 @@ play-n-learn.net:443
 play-now25.online:443
 play-now93.online:443
 play.eco:443
+play.mc.js.cool:443
 play2048.co:443
 play56.net:443
 playagent.io:443
@@ -47712,6 +47716,7 @@ prixa.net:443
 prixacdn.net:443
 prixz.com:443
 prizdo.com:443
+prizepicks.com:443
 prizeplay.com:443
 prn6.com:443
 prnews.io:443
@@ -47925,6 +47930,7 @@ promotextilien.de:443
 promotionalgifts.cn:443
 promova.com:443
 prompolit.info:443
+prompt.gzcrtw.com:443
 promptwatch.com:443
 promptwooh.com:443
 pron247.homes:443
@@ -49565,7 +49571,6 @@ redirectenakslotsafest.com:443
 redirectify.app:443
 redirectnflix.com:443
 redirectraffic.com:443
-redis.io:443
 redjavtube.com:443
 redjournal.org:443
 redkalion.com:443
@@ -51208,7 +51213,6 @@ s-housing.jp:443
 s-proms.ru:443
 s-tech-racing.de:443
 s-wear.co.il:443
-s.ee:443
 s001game.com:443
 s0eb4aly.com:443
 s0ft4pc.com:443
@@ -54262,7 +54266,6 @@ smallkitchenappliancestore.com:443
 smalltattoos.com:443
 smao.ai:443
 smaphocase.com:443
-smapi.xystem138.com:443
 smark.de:443
 smarkets.com:443
 smaronecdn.sbs:443
@@ -55481,6 +55484,7 @@ spr.org.br:443
 spradio.eu:443
 spreadlikewildfire.co.uk:443
 spredirect.com:443
+spring.io:443
 springbme.com:443
 springbranchisd.com:443
 springforestqigong.com:443
@@ -59588,7 +59592,6 @@ timboyce.com:443
 timbr.ai:443
 timbre-echange.com:443
 time.ge:443
-time.is:443
 time.kg:443
 time.mk:443
 time4sleep.co.uk:443
@@ -62791,7 +62794,6 @@ uzmanim.net:443
 uzporna.site:443
 v-sextop1.io:443
 v-storage.jp:443
-v.recipes:443
 v03ai.com:443
 v0d.com:443
 v1.mk:443
@@ -63832,7 +63834,6 @@ virtjew.com:443
 virtocommerce.com:443
 virtocommerce.org:443
 virtra.com:443
-virtualcommtraining.verizon.com:443
 virtualdr.com:443
 virtualdrumming.com:443
 virtualeoffice.cloud:443
@@ -64660,7 +64661,6 @@ warentuin.de:443
 warenwunder.com:443
 warez-ddl.to:443
 warfaremc.eu:443
-warframe.market:443
 warframestat.us:443
 wargaming3d.com:443
 wargo.jp:443
@@ -66244,7 +66244,6 @@ worldtimeserver.com:443
 worldtradeshow.tv:443
 worldtravelstudio.com:443
 worldtruckpart.com:443
-worldvectorlogo.com:443
 worldvpn.live:443
 worldwarwings.com:443
 worldwayelec.com:443
@@ -66315,6 +66314,7 @@ wpmoji.org:443
 wpo365.com:443
 wpoker.io:443
 wpolsce24.tv:443
+wppaunz.com:443
 wpresidence.net:443
 wprost.pl:443
 wpsocialninja.com:443
@@ -66433,31 +66433,30 @@ www-xvideos-com.cv:443
 www-xvideos-com.gay:443
 www.5199dy.com:443
 www.5h.com:443
-www.acces-maroc.ma:443
 www.aeon.com.hk:443#HK
 www.aeon.info:443#HK
 www.affirm.com:443
 www.airasia.com:443
 www.airpremia.com:443#KR
+www.akasantech.com:443
 www.allianz.co.id:443#ID
 www.allianz.co.th:443#TH
 www.allianz.com:443
 www.allianz.com.my:443
 www.asda.com:443
-www.bangbenjiaju.com:443
 www.bathandbodyworks.co.th:443#TH
 www.bitkub.com:443#TH
+www.blibli.com:443
 www.broadcom.com:443
 www.bumrungrad.com:443#TH
 www.buy123.com.tw:443#TW
-www.canadatype.com:443
 www.caritas.org.hk:443#HK
+www.carousell.sg:443
 www.cdzxdz.com:443
 www.com.tw:443
+www.crazygames.fr:443
 www.dbs.com:443#SG
 www.decathlon.com:443
-www.deepl.com:443
-www.dg22.top:443
 www.doordash.com:443
 www.emerson.com:443
 www.fastsoso.cn:443
@@ -66466,10 +66465,9 @@ www.giannidelprete.it:443
 www.gov.se:443
 www.hongkongairport.com:443
 www.hthkh.com:443#HK
-www.hugedomains.com:443
 www.hyundai.com:443#KR
-www.itedev.com:443
 www.jimdo.com:443
+www.jp.pima.gov:443
 www.kia.com:443#KR
 www.kingpower.com:443#TH
 www.kohler.co.id:443#ID
@@ -66488,34 +66486,30 @@ www.nestle.com.cn:443
 www.nexusmods.com:443
 www.nike.qa:443
 www.nokair.com:443#TH
-www.npmjs.com:443
 www.ntu.edu.sg:443
 www.ooredoo.qa:443
 www.ox.ac.uk:443
 www.pcone.com.tw:443#TW
 www.police.uk:443#GB
-www.postman.com:443
 www.razer.com:443#SG
 www.researchgate.net:443
-www.revechat.com:443
 www.sage.com:443
 www.samsungbiologics.com:443#KR
 www.shopify.com:443
 www.sloomb.com:443
-www.spaceship.com:443
+www.sofi.com:443
 www.speedtest.net:443
 www.stheadline.com:443#HK
 www.swowd.com:443
-www.timbuktutravel.com:443
 www.toysrus.co.th:443#TH
 www.tpg.com:443
 www.transunion.hk:443#HK
 www.udacity.com:443
 www.vastnovel.com:443
-www.ventusky.com:443
 www.vexere.com:443#VN
 www.victoriassecretbeauty.co.th:443#TH
 www.visa.cn:443
+www.vmware.com:443
 www.whoer.net:443
 www.wilshire.com:443
 www.wto.org:443
@@ -68047,7 +68041,6 @@ zaacool.com:443
 zaarparty.com:443
 zabasearch.com:443
 zabbix.com:443
-zabc.net:443
 zaborona.help:443
 zachariahs.world:443
 zachava.com:443
@@ -68206,6 +68199,7 @@ zelmer.pl:443
 zelouffabrics.com:443
 zelpac.co.zw:443
 zemoj.com:443
+zen-browser.app:443
 zen-cart.com:443
 zen-walk.de:443
 zena-onylu.store:443
