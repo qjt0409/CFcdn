@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-05_03:02",
-  "ipv4_unique": 1686,
-  "ipv6_unique": 78,
+  "updated_at_beijing": "2026-12-05_09:47",
+  "ipv4_unique": 1678,
+  "ipv6_unique": 72,
   "domains_unique": 68682,
-  "all_total": 70446,
+  "all_total": 70432,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -30,23 +30,23 @@
   "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
-    "AT": 11,
+    "AT": 10,
     "AU": 10,
     "BR": 5,
     "CA": 11,
     "CH": 10,
     "CN": 3,
-    "DE": 93,
+    "DE": 95,
     "DK": 10,
     "ES": 11,
     "FI": 12,
-    "FR": 16,
+    "FR": 17,
     "GB": 20,
     "HK": 104,
     "IE": 4,
     "IN": 19,
     "IT": 10,
-    "JP": 142,
+    "JP": 139,
     "KR": 78,
     "KZ": 10,
     "MY": 11,
@@ -56,12 +56,12 @@
     "PL": 10,
     "RU": 13,
     "SE": 10,
-    "SG": 218,
+    "SG": 219,
     "TH": 6,
     "TR": 10,
     "TW": 36,
     "UA": 3,
-    "US": 346,
+    "US": 344,
     "VN": 3
   },
   "sources_ok": 131,
@@ -71,14 +71,14 @@
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 99
+        "ipv4": 98
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 41
+        "ipv6": 35
       }
     },
     "Uouin": {
@@ -92,7 +92,7 @@
       "url": "https://ip.164746.xyz",
       "ok": true,
       "found": {
-        "ipv4": 2,
+        "ipv4": 20,
         "domain": 1
       }
     },
@@ -532,7 +532,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 14
+        "ipv4": 12
       }
     },
     "Yuanxiawan": {
