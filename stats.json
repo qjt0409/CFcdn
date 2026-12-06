@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-06_03:15",
-  "ipv4_unique": 1705,
-  "ipv6_unique": 74,
+  "updated_at_beijing": "2026-12-06_08:59",
+  "ipv4_unique": 1707,
+  "ipv6_unique": 75,
   "domains_unique": 68676,
-  "all_total": 70455,
+  "all_total": 70458,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -46,7 +46,7 @@
     "IE": 5,
     "IN": 16,
     "IT": 10,
-    "JP": 129,
+    "JP": 131,
     "KR": 75,
     "KZ": 10,
     "MY": 11,
@@ -56,12 +56,12 @@
     "PL": 11,
     "RU": 14,
     "SE": 10,
-    "SG": 224,
+    "SG": 220,
     "TH": 6,
     "TR": 10,
     "TW": 36,
     "UA": 3,
-    "US": 344,
+    "US": 348,
     "VN": 3
   },
   "sources_ok": 131,
@@ -532,7 +532,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 3
+        "ipv4": 13
       }
     },
     "Yuanxiawan": {
