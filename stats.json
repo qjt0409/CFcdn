@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-06_16:51",
-  "ipv4_unique": 1705,
-  "ipv6_unique": 75,
-  "domains_unique": 68676,
-  "all_total": 70456,
+  "updated_at_beijing": "2026-12-07_01:51",
+  "ipv4_unique": 1684,
+  "ipv6_unique": 76,
+  "domains_unique": 68668,
+  "all_total": 70428,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -31,37 +31,37 @@
   "cidr_ipv6": 103,
   "regions": {
     "AT": 11,
-    "AU": 11,
+    "AU": 10,
     "BR": 5,
-    "CA": 13,
+    "CA": 10,
     "CH": 10,
     "CN": 4,
     "DE": 92,
     "DK": 10,
     "ES": 10,
-    "FI": 11,
-    "FR": 16,
-    "GB": 23,
-    "HK": 105,
+    "FI": 13,
+    "FR": 13,
+    "GB": 17,
+    "HK": 106,
     "IE": 5,
     "IN": 16,
     "IT": 10,
-    "JP": 131,
-    "KR": 75,
+    "JP": 128,
+    "KR": 80,
     "KZ": 10,
     "MY": 11,
-    "NL": 43,
+    "NL": 68,
     "NO": 2,
     "PH": 1,
     "PL": 11,
-    "RU": 14,
-    "SE": 10,
-    "SG": 217,
+    "RU": 15,
+    "SE": 11,
+    "SG": 215,
     "TH": 6,
     "TR": 10,
-    "TW": 36,
+    "TW": 34,
     "UA": 3,
-    "US": 346,
+    "US": 340,
     "VN": 3
   },
   "sources_ok": 131,
@@ -71,14 +71,14 @@
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 98
+        "ipv4": 100
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 40
+        "ipv6": 41
       }
     },
     "Uouin": {
@@ -306,7 +306,7 @@
       "ok": true,
       "found": {
         "ipv4": 2,
-        "ipv6": 10
+        "ipv6": 9
       }
     },
     "bestcf-wetest": {
@@ -320,7 +320,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/xinyitang3/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 18
+        "ipv4": 11
       }
     },
     "bestcf-zhixuan": {
@@ -398,42 +398,42 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/hk.txt",
       "ok": true,
       "found": {
-        "ipv4": 23
+        "ipv4": 22
       }
     },
     "bestcf-s5gy-SG@SG": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/sg.txt",
       "ok": true,
       "found": {
-        "ipv4": 23
+        "ipv4": 24
       }
     },
     "bestcf-s5gy-JP@JP": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/jp.txt",
       "ok": true,
       "found": {
-        "ipv4": 27
+        "ipv4": 18
       }
     },
     "bestcf-s5gy-KR@KR": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/kr.txt",
       "ok": true,
       "found": {
-        "ipv4": 18
+        "ipv4": 23
       }
     },
     "bestcf-s5gy-TW@TW": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/tw.txt",
       "ok": true,
       "found": {
-        "ipv4": 7
+        "ipv4": 8
       }
     },
     "bestcf-s5gy-US@US": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/us.txt",
       "ok": true,
       "found": {
-        "ipv4": 21
+        "ipv4": 24
       }
     },
     "bestcf-tiancheng": {
@@ -490,7 +490,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/all.txt",
       "ok": true,
       "found": {
-        "ipv4": 69
+        "ipv4": 66
       }
     },
     "bestcf-tiancheng3": {
@@ -532,7 +532,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 3
+        "ipv4": 5
       }
     },
     "Yuanxiawan": {
@@ -560,7 +560,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 5
+        "ipv4": 4
       }
     },
     "Ahang": {
@@ -775,7 +775,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/mini.txt",
       "ok": true,
       "found": {
-        "ipv4": 37
+        "ipv4": 36
       }
     },
     "bestcf-tiancheng2-HK@HK": {
@@ -810,14 +810,14 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix.txt",
       "ok": true,
       "found": {
-        "ipv4": 260
+        "ipv4": 261
       }
     },
     "bestcf-random-region-mix2": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix2.txt",
       "ok": true,
       "found": {
-        "ipv4": 430
+        "ipv4": 431
       }
     },
     "bestcf-warp-masque-443": {
