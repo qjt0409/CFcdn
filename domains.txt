@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-09_04:23
+domain.list.updated.at#Upd2026-12-09_13:42
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
