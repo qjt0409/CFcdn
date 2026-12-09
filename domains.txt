@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-09_13:42
+domain.list.updated.at#Upd2026-12-10_04:53
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -1813,7 +1813,6 @@ academiccourses.ng:443
 academicpositions.no:443
 academicpositions.se:443
 academie-sciences.fr:443
-academy.7shifts.com:443
 academymarvel.com:443
 acaeum.com:443
 acafor.com:443
@@ -11760,7 +11759,6 @@ cdn.jsdelivr.net:443
 cdn.jwcmdr.top:443
 cdn.partners:443
 cdn.vet:443
-cdn1.jwcmdr.top:443
 cdn20-llamaplayer.xyz:443
 cdn2site.com:443
 cdn3-videodb.online:443
@@ -12054,10 +12052,10 @@ cf.com:443
 cf.com.lb:443
 cf.godns.cc:443
 cf.ircf.space:443
+cf.legspcpd.top:443
 cf.mubaiovo.top:443
 cf.qq.ms:443
 cf.tencentapp.cn:443
-cf.v8.longsays.com:443
 cf.xreak.top:443
 cf1s.cf.3666888.xyz:443
 cfaebooks.com:443
@@ -12089,7 +12087,6 @@ cfx-re.me:443
 cfx.co.id:443
 cfyhsfsjsg111.top:443
 cfyx.aliyun.20237737.xyz:443
-cfyx.dnspod.20237737.xyz:443
 cfyx.qdqqd.com:443
 cga.cw:443
 cgappliances.com:443
@@ -12511,7 +12508,6 @@ china-admissions.com:443
 china-mobile.cname.cloudflare.468123.xyz:443
 china-silicon-alloy.com:443
 china-steel-pipe.com:443
-china-telecom.cname.cloudflare.468123.xyz:443
 china-unicom.cname.cloudflare.468123.xyz:443
 china.mfa.gov.ua:443#UA
 china1y.com:443
@@ -15239,7 +15235,6 @@ ctrs.com.ua:443
 cts-workwear.com:443
 ctsbw.com:443
 ctscollege.com:443
-ctsg.cfyx.aliyun.20237737.xyz:443
 ctshop.rs:443
 ctsmnfx.com:443
 cttmed.ch:443
@@ -16526,6 +16521,7 @@ delraybeach.com:443
 delt.io:443
 delta-wiki.win:443
 delta.kim:443
+delta68.cf.090227.xyz:443
 deltaacdrives.com:443
 deltacomputer.com:443
 deltaconnected.com:443
@@ -26758,7 +26754,6 @@ guiamaisbr.com:443
 guiamapa.com:443
 guiame.com.br:443
 guiato.com.br:443
-guide.for.edu.sg:443
 guidealong.com:443
 guideandgo.com:443
 guided.news:443
@@ -35825,7 +35820,6 @@ m-powered.ro:443
 m-techperformance.com:443
 m-translate.org.ua:443
 m.international:443
-m.iyf.tv:443
 m.mp:443
 m.ua:443
 m00nshot.com:443
@@ -47714,6 +47708,7 @@ prixa.net:443
 prixacdn.net:443
 prixz.com:443
 prizdo.com:443
+prizepicks.com:443
 prizeplay.com:443
 prn6.com:443
 prnews.io:443
@@ -52957,6 +52952,7 @@ shanding.cc:443
 shandorashop.com:443
 shaneandsimple.com:443
 shanecos.com:443
+shanghai.mfa.gov.ua:443
 shanghai108821.com:443
 shanghai369.com:443
 shanghai369.net:443
@@ -55480,6 +55476,7 @@ spr.org.br:443
 spradio.eu:443
 spreadlikewildfire.co.uk:443
 spredirect.com:443
+spring.io:443
 springbme.com:443
 springbranchisd.com:443
 springforestqigong.com:443
@@ -66451,11 +66448,9 @@ www.caritas.org.hk:443#HK
 www.carousell.sg:443
 www.cdzxdz.com:443
 www.com.tw:443
-www.crazygames.fr:443
 www.dbs.com:443#SG
 www.decathlon.com:443
 www.deepl.com:443
-www.dentoncounty.gov:443
 www.dg22.top:443
 www.doordash.com:443
 www.emerson.com:443
@@ -66473,6 +66468,7 @@ www.kingpower.com:443#TH
 www.kohler.co.id:443#ID
 www.lacoste.qa:443
 www.leics.police.uk:443
+www.mastervolt.com:443
 www.mc.js.cool:443
 www.mfyx.cn:443
 www.minorhotels.com:443#TH
@@ -67538,7 +67534,6 @@ yfftzhjvemhy.net:443
 yfjc.xyz:443
 yflix.pl:443
 yfmj8.com:443
-yfvsdf.cf.3666888.xyz:443
 yg1.ygkkk.dpdns.org:443
 yg10.ygkkk.dpdns.org:443
 yg11.ygkkk.dpdns.org:443
@@ -67977,6 +67972,7 @@ ywzhenxin.com:443
 ywzjb.com:443
 yx-ski.com:443
 yxcju.com:443
+yxip.cdn.sjzhk.top:443
 yxiw-yno.online:443
 yxmin.com:443
 yxos-fozuh.online:443
