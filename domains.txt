@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-11_11:24
+domain.list.updated.at#Upd2026-12-12_04:49
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -257,6 +257,7 @@ domain.list.updated.at#Upd2026-12-11_11:24
 12sports.gr:443
 12thblog.com:443
 12treasures.com:443
+131.youxuan.cf.090227.xyz:443
 131421520.xyz:443
 13145.net:443
 1320motorsports.com.au:443
@@ -11755,7 +11756,6 @@ cdn.cf.3666888.xyz:443
 cdn.diamonds:443
 cdn.fiatnorm.us.kg:443
 cdn.jsdelivr.net:443
-cdn.jwcmdr.top:443
 cdn.partners:443
 cdn.vet:443
 cdn20-llamaplayer.xyz:443
@@ -12041,11 +12041,13 @@ cf-nel.com:443
 cf.090227.xyz:443
 cf.130519.xyz:443
 cf.3666888.xyz:443
+cf.468123.xyz:443
 cf.777791.xyz:443
 cf.877771.xyz:443
 cf.877774.xyz:443
 cf.92555.xyz:443
 cf.cf.3666888.xyz:443
+cf.cloudflare.182682.xyz:443
 cf.com:443
 cf.com.lb:443
 cf.godns.cc:443
@@ -12066,6 +12068,7 @@ cfi-dev.tech:443
 cfi.trade:443
 cfif.org:443
 cfindustries.com:443
+cfip-avg.stoeaves.us.ci:443
 cfip-ct.stoeaves.us.ci:443
 cfm.co.nz:443
 cfm.com.pe:443
@@ -13316,6 +13319,7 @@ cloudflare-ech.com:443
 cloudflare-eth.com:443
 cloudflare-ip.mofashi.ltd:443
 cloudflare.182682.xyz:443
+cloudflare.19931110.xyz:443
 cloudflare.468123.xyz:443
 cloudflare.cfgo.cc:443
 cloudflare.cnae.top:443
@@ -13458,7 +13462,6 @@ cmc.ie:443
 cmcc.877774.xyz:443
 cmcc.cc.cd:443
 cmcc.cloudflare.seeck.cn:443
-cmcc.vvvv.ee:443
 cmcmotorsports.com:443
 cmco.com:443
 cmcss.net:443
@@ -15194,11 +15197,9 @@ cswca.org:443
 csymerchhaven.com:443
 csyvinylstore.com:443
 csyx.xyz:443
-ct.090227.xyz:443
 ct.877774.xyz:443
 ct.cloudflare.byoip.top:443
 ct.com:443
-ct.hw.090227.xyz:443
 ct.nl:443
 ct1bet.com:443
 ct77dw.com:443
@@ -30093,6 +30094,7 @@ ijrpr.com:443
 ika.xyz:443
 ikamper.com:443
 ikanbot.com:443
+ikankeji.com:443
 ikaraoke.cz:443
 ikaria.com.tr:443
 ikcij.com:443
@@ -37679,6 +37681,7 @@ meritmusic.org:443
 merito.pl:443
 meritoapostilas.com.br:443
 meritogo.pl:443
+merlin.ns.cloudflare.com:443
 merlininkazani.com:443
 merlinlibrary.com:443
 merlinwz.com:443
@@ -52952,7 +52955,6 @@ shanding.cc:443
 shandorashop.com:443
 shaneandsimple.com:443
 shanecos.com:443
-shanghai.mfa.gov.ua:443
 shanghai108821.com:443
 shanghai369.com:443
 shanghai369.net:443
@@ -57301,7 +57303,6 @@ taiwaniot.com.tw:443
 taiwanwire.com:443
 taiwanyello.com:443
 tajeercarrent.com:443
-tajikistan.mfa.gov.ua:443
 tajima-direct.com:443
 taka61.net:443
 takabet11.com:443
@@ -62651,7 +62652,6 @@ uspoloassn.in:443
 usportablerestroom.com:443
 usportablerestroomtrailers.com:443
 usportableshowertrailers.com:443
-uspto.gov:443
 uspumpparts.com:443
 ussanews.com:443
 ussconstitutionmuseum.org:443
@@ -66458,8 +66458,8 @@ www.doordash.com:443
 www.emerson.com:443
 www.fastsoso.cn:443
 www.giannidelprete.it:443
-www.gov.il:443
 www.gov.se:443
+www.hdmoli.com:443
 www.hongkongairport.com:443
 www.hthkh.com:443#HK
 www.hyundai.com:443#KR
@@ -66470,7 +66470,6 @@ www.kingpower.com:443#TH
 www.kohler.co.id:443#ID
 www.lacoste.qa:443
 www.leics.police.uk:443
-www.mastervolt.com:443
 www.mc.js.cool:443
 www.mfyx.cn:443
 www.minorhotels.com:443#TH
@@ -66495,6 +66494,7 @@ www.sage.com:443
 www.samsungbiologics.com:443#KR
 www.shopify.com:443
 www.sloomb.com:443
+www.sofi.com:443
 www.speedtest.net:443
 www.stheadline.com:443#HK
 www.swowd.com:443
@@ -67973,6 +67973,7 @@ ywz1.com:443
 ywzhenxin.com:443
 ywzjb.com:443
 yx-ski.com:443
+yx.cf.090227.xyz:443
 yxcju.com:443
 yxiw-yno.online:443
 yxmin.com:443

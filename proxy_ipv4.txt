@@ -1,4 +1,4 @@
-proxy.ipv4.list.updated.at#Upd2026-12-11_11:24
+proxy.ipv4.list.updated.at#Upd2026-12-12_04:49
 8.209.37.117:443
 8.209.37.182:443
 8.209.45.47:443
