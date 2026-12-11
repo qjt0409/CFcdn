@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-10_17:33
+domain.list.updated.at#Upd2026-12-11_11:24
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -1000,7 +1000,6 @@ domain.list.updated.at#Upd2026-12-10_17:33
 52th.net:443
 52tuishu.com:443
 52tvdy.com:443
-53.fs1.hubspotusercontent-na1.net:443
 53006561.com:443
 531292.com:443
 535bet.win:443
@@ -12042,12 +12041,11 @@ cf-nel.com:443
 cf.090227.xyz:443
 cf.130519.xyz:443
 cf.3666888.xyz:443
-cf.468123.xyz:443
 cf.777791.xyz:443
+cf.877771.xyz:443
 cf.877774.xyz:443
 cf.92555.xyz:443
 cf.cf.3666888.xyz:443
-cf.cloudflare.182682.xyz:443
 cf.com:443
 cf.com.lb:443
 cf.godns.cc:443
@@ -12068,7 +12066,6 @@ cfi-dev.tech:443
 cfi.trade:443
 cfif.org:443
 cfindustries.com:443
-cfip-avg.stoeaves.us.ci:443
 cfip-ct.stoeaves.us.ci:443
 cfm.co.nz:443
 cfm.com.pe:443
@@ -12087,6 +12084,7 @@ cfx-re.me:443
 cfx.co.id:443
 cfyhsfsjsg111.top:443
 cfyx.aliyun.20237737.xyz:443
+cfyx.dnspod.20237737.xyz:443
 cfyx.qdqqd.com:443
 cga.cw:443
 cgappliances.com:443
@@ -12508,6 +12506,7 @@ china-admissions.com:443
 china-mobile.cname.cloudflare.468123.xyz:443
 china-silicon-alloy.com:443
 china-steel-pipe.com:443
+china-telecom.cname.cloudflare.468123.xyz:443
 china-unicom.cname.cloudflare.468123.xyz:443
 china.mfa.gov.ua:443#UA
 china1y.com:443
@@ -13317,7 +13316,6 @@ cloudflare-ech.com:443
 cloudflare-eth.com:443
 cloudflare-ip.mofashi.ltd:443
 cloudflare.182682.xyz:443
-cloudflare.19931110.xyz:443
 cloudflare.468123.xyz:443
 cloudflare.cfgo.cc:443
 cloudflare.cnae.top:443
@@ -15196,9 +15194,11 @@ cswca.org:443
 csymerchhaven.com:443
 csyvinylstore.com:443
 csyx.xyz:443
+ct.090227.xyz:443
 ct.877774.xyz:443
 ct.cloudflare.byoip.top:443
 ct.com:443
+ct.hw.090227.xyz:443
 ct.nl:443
 ct1bet.com:443
 ct77dw.com:443
@@ -15235,6 +15235,7 @@ ctrs.com.ua:443
 cts-workwear.com:443
 ctsbw.com:443
 ctscollege.com:443
+ctsg.cfyx.aliyun.20237737.xyz:443
 ctshop.rs:443
 ctsmnfx.com:443
 cttmed.ch:443
@@ -16521,7 +16522,6 @@ delraybeach.com:443
 delt.io:443
 delta-wiki.win:443
 delta.kim:443
-delta68.cf.090227.xyz:443
 deltaacdrives.com:443
 deltacomputer.com:443
 deltaconnected.com:443
@@ -26430,6 +26430,7 @@ greetvape.co.uk:443
 grefc.org:443
 gregoryjewellers.com.au:443
 gregorypacks.co.kr:443
+greim.no:443
 grejfreak.dk:443
 grelly.uk:443
 grenadachronicle.com:443
@@ -30092,7 +30093,6 @@ ijrpr.com:443
 ika.xyz:443
 ikamper.com:443
 ikanbot.com:443
-ikankeji.com:443
 ikaraoke.cz:443
 ikaria.com.tr:443
 ikcij.com:443
@@ -33195,7 +33195,6 @@ khm01.com:443
 khmer24.com:443
 khmer24.mobi:443
 khmer24.ws:443
-kickstarter.com:443
 kingconv.com:443
 kingdeportes.com:443
 kingdom.com:443
@@ -35518,6 +35517,7 @@ lst.gg:443
 lstore.rs:443
 lsureveille.com:443
 lt.1.hhhhh.eu.org:443
+lt.1930812.xyz:443
 lt.2.hhhhh.eu.org:443
 lt.3.hhhhh.eu.org:443
 lt.4.hhhhh.eu.org:443
@@ -35820,6 +35820,7 @@ m-powered.ro:443
 m-techperformance.com:443
 m-translate.org.ua:443
 m.international:443
+m.iyf.tv:443
 m.mp:443
 m.ua:443
 m00nshot.com:443
@@ -37678,7 +37679,6 @@ meritmusic.org:443
 merito.pl:443
 meritoapostilas.com.br:443
 meritogo.pl:443
-merlin.ns.cloudflare.com:443
 merlininkazani.com:443
 merlinlibrary.com:443
 merlinwz.com:443
@@ -57301,6 +57301,7 @@ taiwaniot.com.tw:443
 taiwanwire.com:443
 taiwanyello.com:443
 tajeercarrent.com:443
+tajikistan.mfa.gov.ua:443
 tajima-direct.com:443
 taka61.net:443
 takabet11.com:443
@@ -62650,6 +62651,7 @@ uspoloassn.in:443
 usportablerestroom.com:443
 usportablerestroomtrailers.com:443
 usportableshowertrailers.com:443
+uspto.gov:443
 uspumpparts.com:443
 ussanews.com:443
 ussconstitutionmuseum.org:443
@@ -66448,16 +66450,16 @@ www.caritas.org.hk:443#HK
 www.carousell.sg:443
 www.cdzxdz.com:443
 www.com.tw:443
+www.crazygames.fr:443
 www.dbs.com:443#SG
 www.decathlon.com:443
 www.deepl.com:443
-www.dg22.top:443
 www.doordash.com:443
 www.emerson.com:443
 www.fastsoso.cn:443
 www.giannidelprete.it:443
+www.gov.il:443
 www.gov.se:443
-www.hdmoli.com:443
 www.hongkongairport.com:443
 www.hthkh.com:443#HK
 www.hyundai.com:443#KR
@@ -66493,7 +66495,6 @@ www.sage.com:443
 www.samsungbiologics.com:443#KR
 www.shopify.com:443
 www.sloomb.com:443
-www.sofi.com:443
 www.speedtest.net:443
 www.stheadline.com:443#HK
 www.swowd.com:443
@@ -67821,6 +67822,7 @@ youwuwz.xyz:443
 youx.pics:443
 youxi500.com:443
 youxuan.cf.090227.xyz:443#UA
+youxuan.cf.123456.xyz:443
 youxuan.cf.3666888.xyz:443
 youxuan.cf.636949.xyz:443
 youyou.sbs:443
@@ -67972,7 +67974,6 @@ ywzhenxin.com:443
 ywzjb.com:443
 yx-ski.com:443
 yxcju.com:443
-yxip.cdn.sjzhk.top:443
 yxiw-yno.online:443
 yxmin.com:443
 yxos-fozuh.online:443
