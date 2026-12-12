@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-12_04:49",
-  "ipv4_unique": 1692,
-  "ipv6_unique": 72,
+  "updated_at_beijing": "2026-12-12_19:02",
+  "ipv4_unique": 1690,
+  "ipv6_unique": 75,
   "domains_unique": 68671,
-  "all_total": 70435,
+  "all_total": 70436,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -30,14 +30,14 @@
   "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
-    "AE": 2,
+    "AE": 1,
     "AT": 11,
     "AU": 10,
     "BR": 5,
     "CA": 10,
     "CH": 10,
     "CN": 4,
-    "DE": 92,
+    "DE": 91,
     "DK": 10,
     "ES": 10,
     "FI": 11,
@@ -47,7 +47,7 @@
     "IE": 5,
     "IN": 16,
     "IT": 10,
-    "JP": 135,
+    "JP": 136,
     "KR": 78,
     "KZ": 10,
     "MY": 11,
@@ -57,29 +57,29 @@
     "PL": 12,
     "RU": 13,
     "SE": 10,
-    "SG": 228,
+    "SG": 227,
     "TH": 4,
     "TR": 10,
     "TW": 35,
     "UA": 4,
-    "US": 358,
+    "US": 364,
     "VN": 3
   },
-  "sources_ok": 129,
+  "sources_ok": 131,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 102
+        "ipv4": 106
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 41
+        "ipv6": 40
       }
     },
     "Uouin": {
@@ -132,13 +132,17 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv6": 6
+      }
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -170,7 +174,7 @@
       "url": "https://ipdb.api.030101.xyz/?type=bestproxy&country=true",
       "ok": true,
       "found": {
-        "ipv4": 120
+        "ipv4": 117
       }
     },
     "CFST-cidr4": {
@@ -677,7 +681,7 @@
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/bestproxy%26country.txt",
       "ok": true,
       "found": {
-        "ipv4": 120
+        "ipv4": 117
       }
     },
     "IPDB-proxy-file": {
@@ -698,7 +702,7 @@
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.csv",
       "ok": true,
       "found": {
-        "ipv4": 120
+        "ipv4": 117
       }
     },
     "IPDB-root-bestproxy": {
