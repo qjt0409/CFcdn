@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-15_13:02
+domain.list.updated.at#Upd2026-12-16_09:08
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -257,6 +257,7 @@ domain.list.updated.at#Upd2026-12-15_13:02
 12sports.gr:443
 12thblog.com:443
 12treasures.com:443
+131.youxuan.cf.090227.xyz:443
 131421520.xyz:443
 13145.net:443
 1320motorsports.com.au:443
@@ -1813,6 +1814,7 @@ academiccourses.ng:443
 academicpositions.no:443
 academicpositions.se:443
 academie-sciences.fr:443
+academy.7shifts.com:443
 academymarvel.com:443
 acaeum.com:443
 acafor.com:443
@@ -6223,7 +6225,6 @@ azscore.es:443
 azscore.id:443
 azseries.org:443
 azubiyo.de:443
-azul.com:443
 azulemex.com:443
 azulesportes.com.br:443
 azulguide.com:443
@@ -11696,7 +11697,6 @@ ccxqwolbriouv.site:443
 ccxx681y.com:443
 ccxxyydh.com:443
 ccyouzan.com:443
-cd.cloudflare.19931110.xyz:443
 cda-amc.ca:443
 cda.org:443
 cda.pl:443
@@ -11750,7 +11750,6 @@ cdn.2020111.xyz:443
 cdn.204910.best:443
 cdn.2158.cc:443
 cdn.262832.xyz:443
-cdn.2x.nz:443
 cdn.7zz.cn:443
 cdn.boutique:443
 cdn.cf.3666888.xyz:443
@@ -11758,8 +11757,10 @@ cdn.ddeed.de:443
 cdn.diamonds:443
 cdn.fiatnorm.us.kg:443
 cdn.jsdelivr.net:443
+cdn.jwcmdr.top:443
 cdn.partners:443
 cdn.vet:443
+cdn1.jwcmdr.top:443
 cdn20-llamaplayer.xyz:443
 cdn2site.com:443
 cdn3-videodb.online:443
@@ -12042,7 +12043,6 @@ cf-isite.net:443
 cf-nel.com:443
 cf.090227.xyz:443
 cf.130519.xyz:443
-cf.22233388.xyz:443
 cf.3666888.xyz:443
 cf.468123.xyz:443
 cf.777791.xyz:443
@@ -12067,7 +12067,6 @@ cfi-dev.tech:443
 cfi.trade:443
 cfif.org:443
 cfindustries.com:443
-cfip-avg.stoeaves.us.ci:443
 cfip-ct.stoeaves.us.ci:443
 cfm.co.nz:443
 cfm.com.pe:443
@@ -12085,6 +12084,7 @@ cfvip.cf.3666888.xyz:443
 cfx-re.me:443
 cfx.co.id:443
 cfyhsfsjsg111.top:443
+cfyx.dnspod.20237737.xyz:443
 cfyx.qdqqd.com:443
 cga.cw:443
 cgappliances.com:443
@@ -12553,6 +12553,7 @@ chinesemov.com:443
 chineseporn.asia:443
 chinesesmartwatches.com:443
 chinmounts.com:443
+chinwa.cf.090227.xyz:443
 chip-chip.com:443
 chip-components.com:443
 chip-inventory.com:443
@@ -13460,6 +13461,7 @@ cmc.ie:443
 cmcc.877774.xyz:443
 cmcc.cc.cd:443
 cmcc.cloudflare.seeck.cn:443
+cmcc.vvvv.ee:443
 cmcmotorsports.com:443
 cmco.com:443
 cmcss.net:443
@@ -13908,6 +13910,7 @@ comeonbonus.se:443
 comeontasktogether.top:443
 comerc.com.br:443
 comercialcandela.com:443
+comet57.cf.090227.xyz:443
 comeup.com:443
 comexicloud.com:443
 comexlive.org:443
@@ -15195,7 +15198,6 @@ cswca.org:443
 csymerchhaven.com:443
 csyvinylstore.com:443
 csyx.xyz:443
-ct.090227.xyz:443
 ct.877774.xyz:443
 ct.cloudflare.byoip.top:443
 ct.com:443
@@ -15633,7 +15635,6 @@ d9jt.com:443
 d9pro.com:443
 da-29598-tr.xyz:443
 da.gd:443
-da.mfa.gov.ua:443
 da0755.com:443
 da3mlg.com:443
 daai.tv:443
@@ -20675,6 +20676,7 @@ etboo.cc:443
 etbrett.com:443
 etczone.com:443
 etdzheater.com:443
+eteaf.cf.3666888.xyz:443
 etechbuy.com:443
 etechparts.com:443
 etel.com.bd:443
@@ -26754,7 +26756,6 @@ guiamaisbr.com:443
 guiamapa.com:443
 guiame.com.br:443
 guiato.com.br:443
-guide.for.edu.sg:443
 guidealong.com:443
 guideandgo.com:443
 guided.news:443
@@ -30093,6 +30094,7 @@ ijrpr.com:443
 ika.xyz:443
 ikamper.com:443
 ikanbot.com:443
+ikankeji.com:443
 ikaraoke.cz:443
 ikaria.com.tr:443
 ikcij.com:443
@@ -30284,6 +30286,7 @@ imeteo.sk:443
 imfixed.co.uk:443
 img-autoconnect.uk:443
 img-cache.net:443
+img.css.sd:443
 img.email:443
 img.ly:443
 img2video.ai:443
@@ -33292,7 +33295,6 @@ kinook.com:443
 kinootziv.com:443
 kinozal.guru:443
 kinozal.me:443
-kinsta.com:443
 kiora.co.nz:443
 kipa.co.il:443
 kipalohadamesmode.nl:443
@@ -35004,6 +35006,7 @@ liwa.co:443
 liwupuba.com:443
 lixinzhe.com:443
 liyangzhanjiao.com:443
+liz.us.ci:443
 lizanest.com:443
 lizarder.com:443
 lizhihan.com:443
@@ -36110,6 +36113,7 @@ maikadaughters.com:443
 mail-archive.com:443
 mail-signatures.com:443
 mail.gw:443
+mail.notion.com:443
 mail.td:443
 mail.tm:443
 mailbanger.com:443
@@ -37678,6 +37682,7 @@ meritmusic.org:443
 merito.pl:443
 meritoapostilas.com.br:443
 meritogo.pl:443
+merlin.ns.cloudflare.com:443
 merlininkazani.com:443
 merlinlibrary.com:443
 merlinwz.com:443
@@ -62565,6 +62570,7 @@ usdc.com:443
 usdentalservice.com:443
 usdermatologypartners.com:443
 usdtpoker.club:443
+use.fontawesome.com:443
 useapi.net:443
 useauroradiva.com:443
 usebeacon.app:443
@@ -66305,7 +66311,6 @@ wpmoji.org:443
 wpo365.com:443
 wpoker.io:443
 wpolsce24.tv:443
-wppaunz.com:443
 wpresidence.net:443
 wprost.pl:443
 wpsocialninja.com:443
@@ -66435,6 +66440,7 @@ www.allianz.co.th:443#TH
 www.allianz.com:443
 www.allianz.com.my:443
 www.asda.com:443
+www.bangbenjiaju.com:443
 www.bathandbodyworks.co.th:443#TH
 www.bitkub.com:443#TH
 www.broadcom.com:443
@@ -66447,8 +66453,6 @@ www.com.tw:443
 www.crazygames.fr:443
 www.dbs.com:443#SG
 www.decathlon.com:443
-www.deepl.com:443
-www.dg22.top:443
 www.doordash.com:443
 www.emerson.com:443
 www.fastsoso.cn:443
@@ -66456,16 +66460,17 @@ www.galgamex.net:443
 www.giannidelprete.it:443
 www.gov.il:443
 www.gov.se:443
+www.hdmoli.com:443
 www.hongkongairport.com:443
 www.hthkh.com:443#HK
 www.hyundai.com:443#KR
 www.jimdo.com:443
+www.jp.pima.gov:443
 www.kia.com:443#KR
 www.kingpower.com:443#TH
 www.kohler.co.id:443#ID
 www.lacoste.qa:443
 www.leics.police.uk:443
-www.mastervolt.com:443
 www.mc.js.cool:443
 www.mfyx.cn:443
 www.minorhotels.com:443#TH
@@ -66502,7 +66507,6 @@ www.vastnovel.com:443
 www.vexere.com:443#VN
 www.victoriassecretbeauty.co.th:443#TH
 www.visa.cn:443
-www.vmware.com:443
 www.wilshire.com:443
 www.wto.org:443
 www.xiaoshuofen.com:443
@@ -67969,7 +67973,6 @@ ywz1.com:443
 ywzhenxin.com:443
 ywzjb.com:443
 yx-ski.com:443
-yx.cf.090227.xyz:443
 yxcju.com:443
 yxiw-yno.online:443
 yxmin.com:443
