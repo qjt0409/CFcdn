@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-17_05:42",
-  "ipv4_unique": 1700,
-  "ipv6_unique": 58,
+  "updated_at_beijing": "2026-12-17_10:22",
+  "ipv4_unique": 1696,
+  "ipv6_unique": 64,
   "domains_unique": 68664,
-  "all_total": 70422,
+  "all_total": 70424,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -37,7 +37,7 @@
     "CA": 10,
     "CH": 10,
     "CN": 4,
-    "DE": 92,
+    "DE": 91,
     "DK": 10,
     "ES": 10,
     "FI": 12,
@@ -47,7 +47,7 @@
     "IE": 5,
     "IN": 18,
     "IT": 11,
-    "JP": 141,
+    "JP": 140,
     "KR": 79,
     "KZ": 10,
     "MY": 9,
@@ -57,15 +57,15 @@
     "PL": 10,
     "RU": 13,
     "SE": 10,
-    "SG": 234,
+    "SG": 227,
     "TH": 4,
     "TR": 10,
     "TW": 35,
     "UA": 2,
-    "US": 343,
+    "US": 348,
     "VN": 3
   },
-  "sources_ok": 129,
+  "sources_ok": 131,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
@@ -132,13 +132,17 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv6": 6
+      }
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -528,7 +532,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 23
+        "ipv4": 11
       }
     },
     "Yuanxiawan": {
@@ -556,7 +560,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 5
+        "ipv4": 6
       }
     },
     "Ahang": {
