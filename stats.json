@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-17_10:22",
-  "ipv4_unique": 1696,
-  "ipv6_unique": 64,
+  "updated_at_beijing": "2026-12-17_17:45",
+  "ipv4_unique": 1703,
+  "ipv6_unique": 68,
   "domains_unique": 68664,
-  "all_total": 70424,
+  "all_total": 70435,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -36,8 +36,8 @@
     "BR": 5,
     "CA": 10,
     "CH": 10,
-    "CN": 4,
-    "DE": 91,
+    "CN": 2,
+    "DE": 92,
     "DK": 10,
     "ES": 10,
     "FI": 12,
@@ -47,7 +47,7 @@
     "IE": 5,
     "IN": 18,
     "IT": 11,
-    "JP": 140,
+    "JP": 139,
     "KR": 79,
     "KZ": 10,
     "MY": 9,
@@ -57,12 +57,12 @@
     "PL": 10,
     "RU": 13,
     "SE": 10,
-    "SG": 227,
+    "SG": 230,
     "TH": 4,
     "TR": 10,
     "TW": 35,
     "UA": 2,
-    "US": 348,
+    "US": 361,
     "VN": 3
   },
   "sources_ok": 131,
@@ -72,14 +72,14 @@
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 92
+        "ipv4": 109
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 34
+        "ipv6": 41
       }
     },
     "Uouin": {
@@ -174,7 +174,7 @@
       "url": "https://ipdb.api.030101.xyz/?type=bestproxy&country=true",
       "ok": true,
       "found": {
-        "ipv4": 118
+        "ipv4": 119
       }
     },
     "CFST-cidr4": {
@@ -532,7 +532,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 11
+        "ipv4": 8
       }
     },
     "Yuanxiawan": {
@@ -560,7 +560,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 6
+        "ipv4": 9
       }
     },
     "Ahang": {
@@ -680,7 +680,7 @@
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/bestproxy%26country.txt",
       "ok": true,
       "found": {
-        "ipv4": 118
+        "ipv4": 119
       }
     },
     "IPDB-proxy-file": {
@@ -701,7 +701,7 @@
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.csv",
       "ok": true,
       "found": {
-        "ipv4": 118
+        "ipv4": 119
       }
     },
     "IPDB-root-bestproxy": {
