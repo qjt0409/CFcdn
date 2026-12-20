@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-20_21:16
+domain.list.updated.at#Upd2026-12-21_02:20
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -257,6 +257,7 @@ domain.list.updated.at#Upd2026-12-20_21:16
 12sports.gr:443
 12thblog.com:443
 12treasures.com:443
+131.youxuan.cf.090227.xyz:443
 131421520.xyz:443
 13145.net:443
 1320motorsports.com.au:443
@@ -1814,7 +1815,6 @@ academiccourses.ng:443
 academicpositions.no:443
 academicpositions.se:443
 academie-sciences.fr:443
-academy.7shifts.com:443
 academymarvel.com:443
 acaeum.com:443
 acafor.com:443
@@ -11761,6 +11761,7 @@ cdn.jsdelivr.net:443
 cdn.jwcmdr.top:443
 cdn.partners:443
 cdn.vet:443
+cdn1.jwcmdr.top:443
 cdn20-llamaplayer.xyz:443
 cdn2site.com:443
 cdn3-videodb.online:443
@@ -12047,7 +12048,6 @@ cf.3666888.xyz:443
 cf.468123.xyz:443
 cf.777791.xyz:443
 cf.877774.xyz:443
-cf.92555.xyz:443
 cf.cf.3666888.xyz:443
 cf.com:443
 cf.com.lb:443
@@ -12064,11 +12064,11 @@ cfah.org:443
 cfany.org:443
 cfbenchmarks.com:443
 cfcybernews.eu:443
-cfgo.timelate.com:443
 cfi-dev.tech:443
 cfi.trade:443
 cfif.org:443
 cfindustries.com:443
+cfip-avg.stoeaves.us.ci:443
 cfip-ct.stoeaves.us.ci:443
 cfm.co.nz:443
 cfm.com.pe:443
@@ -12087,6 +12087,7 @@ cfx-re.me:443
 cfx.co.id:443
 cfyhsfsjsg111.top:443
 cfyx.aliyun.20237737.xyz:443
+cfyx.dnspod.20237737.xyz:443
 cfyx.qdqqd.com:443
 cga.cw:443
 cgappliances.com:443
@@ -12508,6 +12509,7 @@ china-admissions.com:443
 china-mobile.cname.cloudflare.468123.xyz:443
 china-silicon-alloy.com:443
 china-steel-pipe.com:443
+china-telecom.cname.cloudflare.468123.xyz:443
 china-unicom.cname.cloudflare.468123.xyz:443
 china.mfa.gov.ua:443#UA
 china1y.com:443
@@ -12554,7 +12556,6 @@ chinesemov.com:443
 chineseporn.asia:443
 chinesesmartwatches.com:443
 chinmounts.com:443
-chinwa.cf.090227.xyz:443
 chip-chip.com:443
 chip-components.com:443
 chip-inventory.com:443
@@ -14231,7 +14232,6 @@ consorziobaias.com:443
 constantcaretechnology.com:443
 constiintaortodoxa.ro:443
 constitutingamerica.org:443
-constitution.congress.gov:443
 construct101.com:443
 constructfocus.com:443
 constructiondive.com:443
@@ -15199,9 +15199,11 @@ cswca.org:443
 csymerchhaven.com:443
 csyvinylstore.com:443
 csyx.xyz:443
+ct.090227.xyz:443
 ct.877774.xyz:443
 ct.cloudflare.byoip.top:443
 ct.com:443
+ct.hw.090227.xyz:443
 ct.nl:443
 ct1bet.com:443
 ct77dw.com:443
@@ -18013,7 +18015,6 @@ dovel.shop:443
 doverforge.com:443
 doversaddlery.com:443
 dowdlesports.com:443
-down.anycast.mom:443
 down2002.com:443
 down249.com:443
 down4soundshop.com:443
@@ -27306,6 +27307,7 @@ happytradingslimited.com:443
 harakahdaily.net:443
 harat.ru:443
 harbor-97.shop:443
+harbor58.cf.123456.xyz:443
 harborglobal.com:443
 harbormortgage.net:443
 harcaahmof.com:443
@@ -30096,6 +30098,7 @@ ijrpr.com:443
 ika.xyz:443
 ikamper.com:443
 ikanbot.com:443
+ikankeji.com:443
 ikaraoke.cz:443
 ikaria.com.tr:443
 ikcij.com:443
@@ -33198,7 +33201,6 @@ khm01.com:443
 khmer24.com:443
 khmer24.mobi:443
 khmer24.ws:443
-kickstarter.com:443
 kingconv.com:443
 kingdeportes.com:443
 kingdom.com:443
@@ -33296,7 +33298,6 @@ kinook.com:443
 kinootziv.com:443
 kinozal.guru:443
 kinozal.me:443
-kinsta.com:443
 kiora.co.nz:443
 kipa.co.il:443
 kipalohadamesmode.nl:443
@@ -35823,6 +35824,7 @@ m-powered.ro:443
 m-techperformance.com:443
 m-translate.org.ua:443
 m.international:443
+m.iyf.tv:443
 m.mp:443
 m.ua:443
 m00nshot.com:443
@@ -37680,6 +37682,7 @@ meritmusic.org:443
 merito.pl:443
 meritoapostilas.com.br:443
 meritogo.pl:443
+merlin.ns.cloudflare.com:443
 merlininkazani.com:443
 merlinlibrary.com:443
 merlinwz.com:443
@@ -38037,6 +38040,7 @@ midiabahia.com.br:443
 midiajur.com.br:443
 midiamax.com.br:443
 midillinoisrealtors.com:443
+midjourney.com:443
 midl.xyz:443
 midlandshonda.com:443
 midlandslotus.co.uk:443
@@ -46410,7 +46414,6 @@ play-n-learn.net:443
 play-now25.online:443
 play-now93.online:443
 play.eco:443
-play.mc.js.cool:443
 play2048.co:443
 play56.net:443
 playagent.io:443
@@ -66429,16 +66432,15 @@ www.aeon.info:443#HK
 www.affirm.com:443
 www.airasia.com:443
 www.airpremia.com:443#KR
-www.akasantech.com:443
 www.allianz.co.id:443#ID
 www.allianz.co.th:443#TH
 www.allianz.com:443
 www.allianz.com.my:443
 www.asda.com:443
+www.bangbenjiaju.com:443
 www.bathandbodyworks.co.th:443#TH
 www.bis.gov:443
 www.bitkub.com:443#TH
-www.blibli.com:443
 www.broadcom.com:443
 www.bumrungrad.com:443#TH
 www.buy123.com.tw:443#TW
@@ -66449,17 +66451,18 @@ www.com.tw:443
 www.dbs.com:443#SG
 www.decathlon.com:443
 www.deepl.com:443
+www.dg22.top:443
 www.doordash.com:443
 www.emerson.com:443
 www.fastsoso.cn:443
 www.giannidelprete.it:443
 www.gov.il:443
 www.gov.se:443
+www.hdmoli.com:443
 www.hongkongairport.com:443
 www.hthkh.com:443#HK
 www.hyundai.com:443#KR
 www.jimdo.com:443
-www.jp.pima.gov:443
 www.kia.com:443#KR
 www.kingpower.com:443#TH
 www.kohler.co.id:443#ID
@@ -67817,7 +67820,6 @@ youwuwz.xyz:443
 youx.pics:443
 youxi500.com:443
 youxuan.cf.090227.xyz:443#UA
-youxuan.cf.123456.xyz:443
 youxuan.cf.3666888.xyz:443
 youxuan.cf.636949.xyz:443
 youyou.sbs:443
@@ -67968,7 +67970,6 @@ ywz1.com:443
 ywzhenxin.com:443
 ywzjb.com:443
 yx-ski.com:443
-yx.cf.090227.xyz:443
 yxcju.com:443
 yxiw-yno.online:443
 yxmin.com:443
