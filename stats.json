@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-20_14:16",
-  "ipv4_unique": 1689,
+  "updated_at_beijing": "2026-12-20_21:16",
+  "ipv4_unique": 1703,
   "ipv6_unique": 70,
   "domains_unique": 68666,
-  "all_total": 70425,
+  "all_total": 70439,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -35,18 +35,18 @@
     "BR": 5,
     "CA": 10,
     "CH": 10,
-    "CN": 2,
-    "DE": 84,
+    "CN": 3,
+    "DE": 83,
     "DK": 10,
     "ES": 10,
     "FI": 11,
     "FR": 12,
-    "GB": 24,
+    "GB": 25,
     "HK": 104,
     "IE": 5,
     "IN": 16,
     "IT": 10,
-    "JP": 146,
+    "JP": 145,
     "KR": 78,
     "KZ": 10,
     "MY": 9,
@@ -61,7 +61,7 @@
     "TR": 10,
     "TW": 34,
     "UA": 2,
-    "US": 359,
+    "US": 358,
     "VN": 3
   },
   "sources_ok": 131,
@@ -559,7 +559,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 5
+        "ipv4": 8
       }
     },
     "Ahang": {
