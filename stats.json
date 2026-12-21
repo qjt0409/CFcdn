@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-21_06:20",
-  "ipv4_unique": 1713,
-  "ipv6_unique": 61,
+  "updated_at_beijing": "2026-12-21_10:01",
+  "ipv4_unique": 1703,
+  "ipv6_unique": 67,
   "domains_unique": 68667,
-  "all_total": 70441,
+  "all_total": 70437,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -32,40 +32,40 @@
   "regions": {
     "AE": 2,
     "AT": 10,
-    "AU": 15,
+    "AU": 14,
     "BR": 5,
     "CA": 10,
     "CH": 10,
     "CN": 3,
     "DE": 87,
-    "DK": 12,
+    "DK": 11,
     "ES": 10,
     "FI": 12,
     "FR": 14,
-    "GB": 20,
-    "HK": 108,
+    "GB": 19,
+    "HK": 107,
     "IE": 5,
-    "IN": 21,
+    "IN": 20,
     "IT": 10,
-    "JP": 136,
-    "KR": 78,
+    "JP": 137,
+    "KR": 77,
     "KZ": 10,
     "MY": 9,
-    "NL": 41,
+    "NL": 42,
     "NO": 2,
     "PH": 1,
     "PL": 10,
     "RU": 12,
     "SE": 10,
-    "SG": 233,
+    "SG": 229,
     "TH": 4,
     "TR": 10,
     "TW": 35,
     "UA": 2,
-    "US": 355,
+    "US": 363,
     "VN": 3
   },
-  "sources_ok": 129,
+  "sources_ok": 131,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
@@ -132,13 +132,17 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv6": 6
+      }
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -528,7 +532,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 21
+        "ipv4": 14
       }
     },
     "Yuanxiawan": {
@@ -556,7 +560,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 8
+        "ipv4": 9
       }
     },
     "Ahang": {
