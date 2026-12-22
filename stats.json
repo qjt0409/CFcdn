@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-22_02:55",
-  "ipv4_unique": 1709,
-  "ipv6_unique": 60,
+  "updated_at_beijing": "2026-12-22_09:22",
+  "ipv4_unique": 1728,
+  "ipv6_unique": 66,
   "domains_unique": 68668,
-  "all_total": 70437,
+  "all_total": 70462,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -37,7 +37,7 @@
     "CA": 10,
     "CH": 10,
     "CN": 3,
-    "DE": 87,
+    "DE": 88,
     "DK": 10,
     "ES": 10,
     "FI": 13,
@@ -46,26 +46,26 @@
     "HK": 111,
     "IE": 5,
     "IN": 19,
-    "IT": 10,
-    "JP": 137,
+    "IT": 11,
+    "JP": 140,
     "KR": 78,
     "KZ": 10,
     "MY": 8,
-    "NL": 42,
+    "NL": 41,
     "NO": 2,
     "PH": 1,
     "PL": 12,
     "RU": 12,
     "SE": 10,
-    "SG": 233,
+    "SG": 235,
     "TH": 4,
     "TR": 10,
     "TW": 34,
     "UA": 1,
-    "US": 347,
+    "US": 349,
     "VN": 3
   },
-  "sources_ok": 129,
+  "sources_ok": 131,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
@@ -93,7 +93,7 @@
       "url": "https://ip.164746.xyz",
       "ok": true,
       "found": {
-        "ipv4": 2,
+        "ipv4": 20,
         "domain": 1
       }
     },
@@ -132,13 +132,17 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv6": 6
+      }
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -528,7 +532,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 21
+        "ipv4": 22
       }
     },
     "Yuanxiawan": {
@@ -556,7 +560,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 12
+        "ipv4": 11
       }
     },
     "Ahang": {
