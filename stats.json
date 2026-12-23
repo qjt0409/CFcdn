@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-23_17:55",
-  "ipv4_unique": 1708,
-  "ipv6_unique": 71,
-  "domains_unique": 68666,
-  "all_total": 70445,
+  "updated_at_beijing": "2026-12-24_01:14",
+  "ipv4_unique": 1641,
+  "ipv6_unique": 55,
+  "domains_unique": 68662,
+  "all_total": 70358,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -30,54 +30,54 @@
   "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
-    "AT": 10,
-    "AU": 12,
+    "AT": 11,
+    "AU": 13,
     "BR": 5,
-    "CA": 11,
-    "CH": 11,
-    "CN": 5,
-    "DE": 86,
+    "CA": 10,
+    "CH": 10,
+    "CN": 4,
+    "DE": 85,
     "DK": 10,
-    "ES": 12,
-    "FI": 12,
-    "FR": 13,
-    "GB": 18,
-    "HK": 105,
+    "ES": 10,
+    "FI": 10,
+    "FR": 12,
+    "GB": 19,
+    "HK": 96,
     "IE": 5,
     "IN": 20,
-    "IT": 11,
-    "JP": 139,
-    "KR": 76,
+    "IT": 10,
+    "JP": 131,
+    "KR": 79,
     "KZ": 10,
-    "MY": 9,
-    "NL": 40,
+    "MY": 8,
+    "NL": 44,
     "NO": 2,
     "PH": 1,
     "PL": 11,
-    "RU": 12,
+    "RU": 14,
     "SE": 10,
-    "SG": 227,
+    "SG": 215,
     "TH": 4,
     "TR": 10,
     "TW": 35,
-    "US": 365,
-    "VN": 5
+    "US": 348,
+    "VN": 3
   },
-  "sources_ok": 131,
+  "sources_ok": 129,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 107
+        "ipv4": 89
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 41
+        "ipv6": 29
       }
     },
     "Uouin": {
@@ -91,7 +91,7 @@
       "url": "https://ip.164746.xyz",
       "ok": true,
       "found": {
-        "ipv4": 20,
+        "ipv4": 2,
         "domain": 1
       }
     },
@@ -130,17 +130,13 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": true,
-      "found": {
-        "ipv4": 6
-      }
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": true,
-      "found": {
-        "ipv6": 6
-      }
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -318,7 +314,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/xinyitang3/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 12
+        "ipv4": 9
       }
     },
     "bestcf-zhixuan": {
@@ -347,7 +343,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/Cfxyz.txt",
       "ok": true,
       "found": {
-        "ipv4": 12
+        "ipv4": 3
       }
     },
     "bestcf-gslege-US@US": {
@@ -488,7 +484,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/all.txt",
       "ok": true,
       "found": {
-        "ipv4": 67
+        "ipv4": 68
       }
     },
     "bestcf-tiancheng3": {
@@ -530,7 +526,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 9
+        "ipv4": 4
       }
     },
     "Yuanxiawan": {
@@ -558,7 +554,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 7
+        "ipv4": 6
       }
     },
     "Ahang": {
@@ -808,14 +804,14 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix.txt",
       "ok": true,
       "found": {
-        "ipv4": 249
+        "ipv4": 248
       }
     },
     "bestcf-random-region-mix2": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix2.txt",
       "ok": true,
       "found": {
-        "ipv4": 415
+        "ipv4": 412
       }
     },
     "bestcf-warp-masque-443": {
