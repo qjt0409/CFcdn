@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-25_11:03",
-  "ipv4_unique": 1710,
-  "ipv6_unique": 66,
+  "updated_at_beijing": "2026-12-25_18:26",
+  "ipv4_unique": 1707,
+  "ipv6_unique": 72,
   "domains_unique": 68661,
-  "all_total": 70437,
+  "all_total": 70440,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -36,32 +36,32 @@
     "BR": 5,
     "CA": 10,
     "CH": 11,
-    "CN": 5,
+    "CN": 3,
     "DE": 89,
     "DK": 10,
     "ES": 13,
     "FI": 14,
     "FR": 12,
-    "GB": 20,
+    "GB": 21,
     "HK": 103,
     "IE": 5,
     "IN": 20,
     "IT": 10,
-    "JP": 141,
+    "JP": 142,
     "KR": 74,
     "KZ": 10,
     "MY": 9,
-    "NL": 46,
+    "NL": 47,
     "NO": 2,
     "PH": 1,
     "PL": 11,
     "RU": 12,
     "SE": 10,
-    "SG": 231,
+    "SG": 228,
     "TH": 4,
     "TR": 10,
     "TW": 35,
-    "US": 355,
+    "US": 363,
     "VN": 3
   },
   "sources_ok": 131,
@@ -71,14 +71,14 @@
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 103
+        "ipv4": 110
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 34
+        "ipv6": 41
       }
     },
     "Uouin": {
@@ -531,7 +531,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 12
+        "ipv4": 7
       }
     },
     "Yuanxiawan": {
