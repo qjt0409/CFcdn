@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-25_06:50",
-  "ipv4_unique": 1501,
-  "ipv6_unique": 60,
-  "domains_unique": 68612,
-  "all_total": 70173,
+  "updated_at_beijing": "2026-12-25_11:03",
+  "ipv4_unique": 1710,
+  "ipv6_unique": 66,
+  "domains_unique": 68661,
+  "all_total": 70437,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -11,7 +11,7 @@
       "ipv6": 0
     },
     "edg": {
-      "ipv4": 10,
+      "ipv4": 40,
       "ipv6": 0
     },
     "gc": {
@@ -27,44 +27,44 @@
       "ipv6": 0
     }
   },
-  "cidr_ipv4": 110,
+  "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
     "AE": 1,
-    "AT": 5,
-    "AU": 9,
+    "AT": 10,
+    "AU": 12,
     "BR": 5,
-    "CA": 5,
-    "CH": 5,
+    "CA": 10,
+    "CH": 11,
     "CN": 5,
-    "DE": 76,
-    "DK": 5,
-    "ES": 7,
-    "FI": 9,
-    "FR": 7,
-    "GB": 13,
-    "HK": 101,
+    "DE": 89,
+    "DK": 10,
+    "ES": 13,
+    "FI": 14,
+    "FR": 12,
+    "GB": 20,
+    "HK": 103,
     "IE": 5,
-    "IN": 16,
-    "IT": 5,
-    "JP": 135,
+    "IN": 20,
+    "IT": 10,
+    "JP": 141,
     "KR": 74,
-    "KZ": 5,
-    "MY": 7,
-    "NL": 39,
+    "KZ": 10,
+    "MY": 9,
+    "NL": 46,
     "NO": 2,
     "PH": 1,
-    "PL": 6,
-    "RU": 7,
-    "SE": 5,
-    "SG": 229,
+    "PL": 11,
+    "RU": 12,
+    "SE": 10,
+    "SG": 231,
     "TH": 4,
-    "TR": 5,
+    "TR": 10,
     "TW": 35,
-    "US": 346,
+    "US": 355,
     "VN": 3
   },
-  "sources_ok": 117,
+  "sources_ok": 131,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
@@ -131,13 +131,17 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv6": 6
+      }
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -169,7 +173,7 @@
       "url": "https://ipdb.api.030101.xyz/?type=bestproxy&country=true",
       "ok": true,
       "found": {
-        "ipv4": 117
+        "ipv4": 118
       }
     },
     "CFST-cidr4": {
@@ -225,8 +229,10 @@
     },
     "bestcf-lzj": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/lzj/all.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 52
+      }
     },
     "bestcf-luoli": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/luoli/all.txt",
@@ -460,8 +466,10 @@
     },
     "bestcf-tiancheng-KR@KR": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/kr.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
     },
     "bestcf-tiancheng-TW@TW": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/tw.txt",
@@ -472,8 +480,10 @@
     },
     "bestcf-tiancheng-US@US": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/us.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 12
+      }
     },
     "bestcf-tiancheng2": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/all.txt",
@@ -521,7 +531,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 23
+        "ipv4": 12
       }
     },
     "Yuanxiawan": {
@@ -549,7 +559,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 11
+        "ipv4": 14
       }
     },
     "Ahang": {
@@ -636,8 +646,10 @@
     },
     "IPDB-edg-csv": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestEDG/ipv4.csv",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 40
+      }
     },
     "IPDB-gc-v4": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/bestgcv4.txt",
@@ -667,13 +679,15 @@
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/bestproxy%26country.txt",
       "ok": true,
       "found": {
-        "ipv4": 117
+        "ipv4": 118
       }
     },
     "IPDB-proxy-file": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/bestproxy.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 10
+      }
     },
     "IPDB-proxy-list": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.txt",
@@ -686,7 +700,7 @@
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.csv",
       "ok": true,
       "found": {
-        "ipv4": 117
+        "ipv4": 118
       }
     },
     "IPDB-root-bestproxy": {
@@ -727,8 +741,11 @@
     },
     "bestcf-vps789-top20": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vps789/top20.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 20
+      }
     },
     "bestcf-vps789-top50": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vps789/top50.txt",
@@ -797,8 +814,10 @@
     },
     "bestcf-random-region-mix2": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix2.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 412
+      }
     },
     "bestcf-warp-masque-443": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MASQUE-IPs-443.txt",
@@ -823,8 +842,11 @@
     },
     "bestcf-warp-mini-443": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MINI-443.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 10,
+        "domain": 1
+      }
     },
     "bestcf-warp-mini-8443": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MINI-8443.txt",
@@ -836,8 +858,10 @@
     },
     "bestcf-cidr-all": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/all.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "cidr": 18
+      }
     },
     "bestcf-cidr-core": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/core.txt",
@@ -848,8 +872,10 @@
     },
     "bestcf-cidr-highbw": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/high-bandwidth.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "cidr": 4
+      }
     },
     "bestcf-cidr-lowblock": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/low-blocking.txt",
@@ -917,8 +943,11 @@
     },
     "domain-ai-vps789": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/Domain-AI-VPS789.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 100
+      }
     },
     "domain-ygkkk": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/ygkkk/all.txt",
@@ -961,8 +990,11 @@
     },
     "domain-fiatnorm": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/domain/fiatnorm/all.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 2,
+        "domain": 2
+      }
     }
   }
 }
