@@ -1,10 +1,10 @@
 {
-  "updated_at_beijing": "2026-12-26_01:42",
-  "ipv4_unique": 1665,
-  "ipv6_unique": 51,
+  "updated_at_beijing": "2026-12-26_06:51",
+  "ipv4_unique": 1552,
+  "ipv6_unique": 60,
   "domains_unique": 68662,
-  "all_total": 70378,
-  "proxy_ipv4_unique": 1029,
+  "all_total": 70274,
+  "proxy_ipv4_unique": 470,
   "categories": {
     "ali": {
       "ipv4": 488,
@@ -32,53 +32,53 @@
   "regions": {
     "AE": 1,
     "AT": 10,
-    "AU": 12,
+    "AU": 10,
     "BR": 5,
     "CA": 10,
     "CH": 10,
     "CN": 3,
-    "DE": 87,
-    "DK": 10,
+    "DE": 74,
+    "DK": 11,
     "ES": 11,
     "FI": 14,
     "FR": 13,
-    "GB": 19,
-    "HK": 95,
+    "GB": 14,
+    "HK": 100,
     "IE": 5,
-    "IN": 20,
+    "IN": 15,
     "IT": 10,
-    "JP": 135,
-    "KR": 75,
+    "JP": 104,
+    "KR": 71,
     "KZ": 10,
     "MY": 10,
-    "NL": 42,
+    "NL": 36,
     "NO": 2,
     "PH": 1,
     "PL": 10,
     "RU": 12,
     "SE": 10,
-    "SG": 224,
+    "SG": 230,
     "TH": 4,
     "TR": 10,
-    "TW": 34,
-    "US": 353,
+    "TW": 28,
+    "US": 357,
     "VN": 3
   },
-  "sources_ok": 129,
+  "sources_ok": 112,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 97
+        "ipv4": 99
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 26
+        "ipv6": 35
       }
     },
     "Uouin": {
@@ -141,10 +141,8 @@
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
-      "ok": true,
-      "found": {
-        "ipv4": 1
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "IPDB-bestcfv4": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestCF/bestcfv4.txt",
@@ -248,10 +246,8 @@
     },
     "bestcf-kristi": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/kristi/all.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 37
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-uouin": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/uouin/all.txt",
@@ -291,10 +287,8 @@
     },
     "bestcf-vvhan-v4": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vvhan/ipv4.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 32
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-vvhan-v6": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/vvhan/ipv6.txt",
@@ -363,10 +357,8 @@
     },
     "bestcf-gslege-JP@JP": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/JP.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 21
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-gslege-DE@DE": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/DE.txt",
@@ -412,10 +404,8 @@
     },
     "bestcf-s5gy-KR@KR": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/kr.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 23
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-s5gy-TW@TW": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/s5gy/tw.txt",
@@ -433,11 +423,8 @@
     },
     "bestcf-tiancheng": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/all.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 72,
-        "domain": 4
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-tiancheng-HK@HK": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/hk.txt",
@@ -455,10 +442,8 @@
     },
     "bestcf-tiancheng-JP@JP": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/jp.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 12
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-tiancheng-KR@KR": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/kr.txt",
@@ -469,10 +454,8 @@
     },
     "bestcf-tiancheng-TW@TW": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/tw.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 12
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-tiancheng-US@US": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/us.txt",
@@ -513,29 +496,25 @@
       "url": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/best_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 37
+        "ipv4": 12
       }
     },
     "LZ-telecom": {
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/best_ips.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 3
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "LZ-unicom": {
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 2
+        "ipv4": 18
       }
     },
     "Yuanxiawan": {
       "url": "https://raw.githubusercontent.com/yuanxiawan/cfipv4db/main/cfip.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 15
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "CM3-addressesapi": {
       "url": "https://raw.githubusercontent.com/cmliu/WorkerVless2sub/main/addressesapi.txt",
@@ -555,7 +534,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 15
+        "ipv4": 13
       }
     },
     "Ahang": {
@@ -567,10 +546,8 @@
     },
     "Einsitang": {
       "url": "https://raw.githubusercontent.com/einsitang/my-fast-cf-ip/master/fastips.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 20
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "Hubbylei": {
       "url": "https://raw.githubusercontent.com/hubbylei/bestcf/main/bestcf.txt",
@@ -668,8 +645,8 @@
     },
     "IPDB-gc-csv-v6": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/gcv6.csv",
-      "ok": true,
-      "found": {}
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "IPDB-proxy-country": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/bestproxy%26country.txt",
@@ -687,10 +664,8 @@
     },
     "IPDB-proxy-list": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 723
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "IPDB-proxy-csv": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestProxy/proxy.csv",
@@ -789,10 +764,8 @@
     },
     "bestcf-tiancheng2-US@US": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/us.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 12
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-tiancheng3-mini": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng3/mini.txt",
@@ -824,17 +797,13 @@
     },
     "bestcf-warp-masque-8443": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MASQUE-IPs-8443.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 2048
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-warp-mini": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MINI.txt",
-      "ok": true,
-      "found": {
-        "ipv4": 10
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-warp-mini-443": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/WARP/WARP-MINI-443.txt",
@@ -882,10 +851,8 @@
     },
     "bestcf-cidr-lowlat": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/low-latency.txt",
-      "ok": true,
-      "found": {
-        "cidr": 5
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-cidr-success": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/success.txt",
