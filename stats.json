@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-26_17:53",
-  "ipv4_unique": 1693,
-  "ipv6_unique": 68,
+  "updated_at_beijing": "2026-12-27_00:21",
+  "ipv4_unique": 1677,
+  "ipv6_unique": 52,
   "domains_unique": 68662,
-  "all_total": 70423,
+  "all_total": 70391,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -35,18 +35,18 @@
     "BR": 5,
     "CA": 10,
     "CH": 10,
-    "CN": 3,
+    "CN": 2,
     "DE": 87,
     "DK": 10,
-    "ES": 12,
+    "ES": 11,
     "FI": 14,
     "FR": 13,
-    "GB": 20,
+    "GB": 19,
     "HK": 101,
     "IE": 5,
     "IN": 15,
     "IT": 10,
-    "JP": 137,
+    "JP": 136,
     "KR": 75,
     "KZ": 10,
     "MY": 10,
@@ -56,28 +56,28 @@
     "PL": 10,
     "RU": 12,
     "SE": 10,
-    "SG": 227,
+    "SG": 224,
     "TH": 4,
     "TR": 10,
     "TW": 34,
-    "US": 370,
+    "US": 363,
     "VN": 3
   },
-  "sources_ok": 131,
+  "sources_ok": 129,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 106
+        "ipv4": 96
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 41
+        "ipv6": 27
       }
     },
     "Uouin": {
@@ -130,17 +130,13 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": true,
-      "found": {
-        "ipv4": 6
-      }
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": true,
-      "found": {
-        "ipv6": 6
-      }
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -529,9 +525,7 @@
     "LZ-unicom": {
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
-      "found": {
-        "ipv4": 5
-      }
+      "found": {}
     },
     "Yuanxiawan": {
       "url": "https://raw.githubusercontent.com/yuanxiawan/cfipv4db/main/cfip.txt",
@@ -558,7 +552,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 13
+        "ipv4": 14
       }
     },
     "Ahang": {
