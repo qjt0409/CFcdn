@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-27_15:10
+domain.list.updated.at#Upd2026-12-27_22:33
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -67530,13 +67530,9 @@ yfjc.xyz:443
 yflix.pl:443
 yfmj8.com:443
 yg1.ygkkk.dpdns.org:443
-yg10.ygkkk.dpdns.org:443
 yg11.ygkkk.dpdns.org:443
 yg12.ygkkk.dpdns.org:443
 yg13.ygkkk.dpdns.org:443
-yg2.ygkkk.dpdns.org:443
-yg3.ygkkk.dpdns.org:443
-yg4.ygkkk.dpdns.org:443
 yg5.ygkkk.dpdns.org:443
 yg6.ygkkk.dpdns.org:443
 yg7.ygkkk.dpdns.org:443
