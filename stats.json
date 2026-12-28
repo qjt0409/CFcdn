@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-28_07:49",
-  "ipv4_unique": 1686,
-  "ipv6_unique": 60,
+  "updated_at_beijing": "2026-12-28_14:22",
+  "ipv4_unique": 1698,
+  "ipv6_unique": 70,
   "domains_unique": 68663,
-  "all_total": 70409,
+  "all_total": 70431,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -31,23 +31,23 @@
   "cidr_ipv6": 103,
   "regions": {
     "AE": 2,
-    "AT": 12,
+    "AT": 11,
     "AU": 10,
     "BR": 5,
     "CA": 10,
     "CH": 10,
-    "CN": 5,
-    "DE": 83,
+    "CN": 3,
+    "DE": 84,
     "DK": 10,
     "ES": 10,
     "FI": 13,
     "FR": 11,
     "GB": 18,
-    "HK": 101,
+    "HK": 100,
     "IE": 5,
     "IN": 17,
     "IT": 10,
-    "JP": 138,
+    "JP": 134,
     "KR": 77,
     "KZ": 10,
     "MY": 11,
@@ -57,28 +57,28 @@
     "PL": 11,
     "RU": 13,
     "SE": 10,
-    "SG": 227,
+    "SG": 223,
     "TH": 4,
     "TR": 10,
     "TW": 35,
-    "US": 360,
+    "US": 368,
     "VN": 3
   },
-  "sources_ok": 129,
+  "sources_ok": 131,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 99
+        "ipv4": 100
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 35
+        "ipv6": 41
       }
     },
     "Uouin": {
@@ -92,7 +92,7 @@
       "url": "https://ip.164746.xyz",
       "ok": true,
       "found": {
-        "ipv4": 20,
+        "ipv4": 14,
         "domain": 1
       }
     },
@@ -131,13 +131,17 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv6": 6
+      }
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -525,7 +529,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 14
+        "ipv4": 7
       }
     },
     "Yuanxiawan": {
@@ -553,7 +557,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 8
+        "ipv4": 10
       }
     },
     "Ahang": {
