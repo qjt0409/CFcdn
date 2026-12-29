@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-30_01:58",
-  "ipv4_unique": 1666,
+  "updated_at_beijing": "2026-12-30_07:34",
+  "ipv4_unique": 1667,
   "ipv6_unique": 58,
   "domains_unique": 68666,
-  "all_total": 70390,
+  "all_total": 70391,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -31,24 +31,24 @@
   "cidr_ipv6": 103,
   "regions": {
     "AE": 2,
-    "AT": 11,
-    "AU": 11,
+    "AT": 12,
+    "AU": 12,
     "BR": 3,
     "CA": 10,
     "CH": 10,
-    "CN": 3,
+    "CN": 2,
     "DE": 88,
     "DK": 10,
     "ES": 10,
     "FI": 13,
     "FR": 10,
-    "GB": 19,
+    "GB": 18,
     "HK": 101,
     "IE": 5,
-    "IN": 17,
+    "IN": 15,
     "IT": 11,
-    "JP": 135,
-    "KR": 75,
+    "JP": 134,
+    "KR": 76,
     "KZ": 10,
     "MY": 10,
     "NL": 44,
@@ -57,11 +57,11 @@
     "PL": 10,
     "RU": 13,
     "SE": 10,
-    "SG": 216,
+    "SG": 223,
     "TH": 4,
     "TR": 10,
     "TW": 36,
-    "US": 335,
+    "US": 334,
     "VN": 3
   },
   "sources_ok": 129,
@@ -92,7 +92,7 @@
       "url": "https://ip.164746.xyz",
       "ok": true,
       "found": {
-        "ipv4": 2,
+        "ipv4": 20,
         "domain": 1
       }
     },
@@ -513,7 +513,7 @@
       "url": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/best_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 35
+        "ipv4": 29
       }
     },
     "LZ-telecom": {
@@ -527,7 +527,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 10
+        "ipv4": 12
       }
     },
     "Yuanxiawan": {
