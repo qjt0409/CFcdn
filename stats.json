@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-29_01:45",
-  "ipv4_unique": 1677,
+  "updated_at_beijing": "2026-12-29_09:51",
+  "ipv4_unique": 1696,
   "ipv6_unique": 67,
   "domains_unique": 68662,
-  "all_total": 70406,
+  "all_total": 70425,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -11,7 +11,7 @@
       "ipv6": 0
     },
     "edg": {
-      "ipv4": 40,
+      "ipv4": 10,
       "ipv6": 0
     },
     "gc": {
@@ -30,24 +30,24 @@
   "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
-    "AE": 2,
+    "AE": 1,
     "AT": 10,
-    "AU": 10,
+    "AU": 12,
     "BR": 3,
     "CA": 10,
     "CH": 11,
     "CN": 3,
-    "DE": 82,
-    "DK": 11,
+    "DE": 83,
+    "DK": 10,
     "ES": 10,
     "FI": 15,
     "FR": 11,
-    "GB": 23,
+    "GB": 22,
     "HK": 103,
     "IE": 5,
-    "IN": 17,
+    "IN": 21,
     "IT": 10,
-    "JP": 133,
+    "JP": 136,
     "KR": 74,
     "KZ": 10,
     "MY": 10,
@@ -57,28 +57,28 @@
     "PL": 11,
     "RU": 14,
     "SE": 11,
-    "SG": 230,
+    "SG": 213,
     "TH": 4,
     "TR": 10,
     "TW": 34,
-    "US": 351,
+    "US": 358,
     "VN": 3
   },
-  "sources_ok": 129,
+  "sources_ok": 128,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 100
+        "ipv4": 91
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 41
+        "ipv6": 35
       }
     },
     "Uouin": {
@@ -92,7 +92,7 @@
       "url": "https://ip.164746.xyz",
       "ok": true,
       "found": {
-        "ipv4": 2,
+        "ipv4": 20,
         "domain": 1
       }
     },
@@ -131,13 +131,17 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv4": 6
+      }
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": false,
-      "error": "HTTP Error 404: Not Found"
+      "ok": true,
+      "found": {
+        "ipv6": 6
+      }
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -513,7 +517,7 @@
       "url": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/best_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 33
+        "ipv4": 35
       }
     },
     "LZ-telecom": {
@@ -527,7 +531,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 2
+        "ipv4": 9
       }
     },
     "Yuanxiawan": {
@@ -555,7 +559,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 10
+        "ipv4": 12
       }
     },
     "Ahang": {
@@ -642,10 +646,8 @@
     },
     "IPDB-edg-csv": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestEDG/ipv4.csv",
-      "ok": true,
-      "found": {
-        "ipv4": 40
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "IPDB-gc-v4": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/bestgcv4.txt",
@@ -656,8 +658,8 @@
     },
     "IPDB-gc-v6": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/bestgcv6.txt",
-      "ok": true,
-      "found": {}
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "IPDB-gc-csv-v4": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/gcv4.csv",
@@ -854,10 +856,8 @@
     },
     "bestcf-cidr-all": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/all.txt",
-      "ok": true,
-      "found": {
-        "cidr": 18
-      }
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     "bestcf-cidr-core": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/core.txt",
