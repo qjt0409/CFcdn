@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-29_09:51",
-  "ipv4_unique": 1696,
-  "ipv6_unique": 67,
+  "updated_at_beijing": "2026-12-29_17:30",
+  "ipv4_unique": 1684,
+  "ipv6_unique": 71,
   "domains_unique": 68662,
-  "all_total": 70425,
+  "all_total": 70417,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -11,7 +11,7 @@
       "ipv6": 0
     },
     "edg": {
-      "ipv4": 10,
+      "ipv4": 40,
       "ipv6": 0
     },
     "gc": {
@@ -30,7 +30,7 @@
   "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
-    "AE": 1,
+    "AE": 2,
     "AT": 10,
     "AU": 12,
     "BR": 3,
@@ -43,11 +43,11 @@
     "FI": 15,
     "FR": 11,
     "GB": 22,
-    "HK": 103,
+    "HK": 104,
     "IE": 5,
     "IN": 21,
     "IT": 10,
-    "JP": 136,
+    "JP": 139,
     "KR": 74,
     "KZ": 10,
     "MY": 10,
@@ -61,24 +61,24 @@
     "TH": 4,
     "TR": 10,
     "TW": 34,
-    "US": 358,
+    "US": 369,
     "VN": 3
   },
-  "sources_ok": 128,
+  "sources_ok": 131,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 91
+        "ipv4": 107
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 35
+        "ipv6": 41
       }
     },
     "Uouin": {
@@ -92,7 +92,7 @@
       "url": "https://ip.164746.xyz",
       "ok": true,
       "found": {
-        "ipv4": 20,
+        "ipv4": 2,
         "domain": 1
       }
     },
@@ -531,7 +531,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 9
+        "ipv4": 8
       }
     },
     "Yuanxiawan": {
@@ -559,7 +559,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 12
+        "ipv4": 11
       }
     },
     "Ahang": {
@@ -646,8 +646,10 @@
     },
     "IPDB-edg-csv": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestEDG/ipv4.csv",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "ipv4": 40
+      }
     },
     "IPDB-gc-v4": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/bestgcv4.txt",
@@ -658,8 +660,8 @@
     },
     "IPDB-gc-v6": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/bestgcv6.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {}
     },
     "IPDB-gc-csv-v4": {
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/main/BestGC/gcv4.csv",
@@ -856,8 +858,10 @@
     },
     "bestcf-cidr-all": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/all.txt",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "found": {
+        "cidr": 18
+      }
     },
     "bestcf-cidr-core": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/CIDR/core.txt",
