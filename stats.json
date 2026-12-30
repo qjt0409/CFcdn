@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-30_14:18",
-  "ipv4_unique": 1682,
+  "updated_at_beijing": "2026-12-30_23:05",
+  "ipv4_unique": 1666,
   "ipv6_unique": 69,
   "domains_unique": 68666,
-  "all_total": 70417,
+  "all_total": 70401,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -42,12 +42,12 @@
     "ES": 10,
     "FI": 13,
     "FR": 10,
-    "GB": 18,
+    "GB": 19,
     "HK": 101,
     "IE": 5,
     "IN": 15,
     "IT": 11,
-    "JP": 135,
+    "JP": 134,
     "KR": 76,
     "KZ": 10,
     "MY": 10,
@@ -57,11 +57,11 @@
     "PL": 10,
     "RU": 13,
     "SE": 10,
-    "SG": 230,
+    "SG": 231,
     "TH": 4,
     "TR": 10,
     "TW": 36,
-    "US": 333,
+    "US": 332,
     "VN": 3
   },
   "sources_ok": 131,
@@ -531,7 +531,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 9
+        "ipv4": 7
       }
     },
     "Yuanxiawan": {
@@ -559,7 +559,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 6
+        "ipv4": 5
       }
     },
     "Ahang": {
