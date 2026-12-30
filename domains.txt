@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2026-12-30_23:05
+domain.list.updated.at#Upd2026-12-31_05:20
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -257,6 +257,7 @@ domain.list.updated.at#Upd2026-12-30_23:05
 12sports.gr:443
 12thblog.com:443
 12treasures.com:443
+131.youxuan.cf.090227.xyz:443
 131421520.xyz:443
 13145.net:443
 1320motorsports.com.au:443
@@ -11755,7 +11756,6 @@ cdn.cf.3666888.xyz:443
 cdn.diamonds:443
 cdn.fiatnorm.us.kg:443
 cdn.jsdelivr.net:443
-cdn.jwcmdr.top:443
 cdn.partners:443
 cdn.vet:443
 cdn1.jwcmdr.top:443
@@ -12052,10 +12052,10 @@ cf.godns.cc:443
 cf.ircf.space:443
 cf.legspcpd.top:443
 cf.mubaiovo.top:443
-cf.qq.ms:443
 cf.tencentapp.cn:443
 cf.xreak.top:443
 cf1s.cf.3666888.xyz:443
+cf78z1.cf.090227.xyz:443
 cf78z1.yx.cf.090227.xyz:443
 cfaebooks.com:443
 cfah.org:443
@@ -16522,7 +16522,6 @@ delraybeach.com:443
 delt.io:443
 delta-wiki.win:443
 delta.kim:443
-delta68.cf.090227.xyz:443
 deltaacdrives.com:443
 deltacomputer.com:443
 deltaconnected.com:443
@@ -26431,7 +26430,6 @@ greetvape.co.uk:443
 grefc.org:443
 gregoryjewellers.com.au:443
 gregorypacks.co.kr:443
-greim.no:443
 grejfreak.dk:443
 grelly.uk:443
 grenadachronicle.com:443
@@ -33294,6 +33292,7 @@ kinook.com:443
 kinootziv.com:443
 kinozal.guru:443
 kinozal.me:443
+kinsta.com:443
 kiora.co.nz:443
 kipa.co.il:443
 kipalohadamesmode.nl:443
@@ -35518,6 +35517,7 @@ lst.gg:443
 lstore.rs:443
 lsureveille.com:443
 lt.1.hhhhh.eu.org:443
+lt.1930812.xyz:443
 lt.2.hhhhh.eu.org:443
 lt.3.hhhhh.eu.org:443
 lt.4.hhhhh.eu.org:443
@@ -35820,7 +35820,6 @@ m-powered.ro:443
 m-techperformance.com:443
 m-translate.org.ua:443
 m.international:443
-m.iyf.tv:443
 m.mp:443
 m.ua:443
 m00nshot.com:443
@@ -42269,7 +42268,6 @@ nova.cz:443
 nova.fr:443
 nova.rs:443
 nova.xyz:443
-nova21.cf.090227.xyz:443
 novabookmarks.win:443
 novabox.site:443
 novabrasilfm.com.br:443
@@ -57298,7 +57296,6 @@ taiwaniot.com.tw:443
 taiwanwire.com:443
 taiwanyello.com:443
 tajeercarrent.com:443
-tajikistan.mfa.gov.ua:443
 tajima-direct.com:443
 taka61.net:443
 takabet11.com:443
@@ -62648,6 +62645,7 @@ uspoloassn.in:443
 usportablerestroom.com:443
 usportablerestroomtrailers.com:443
 usportableshowertrailers.com:443
+uspto.gov:443
 uspumpparts.com:443
 ussanews.com:443
 ussconstitutionmuseum.org:443
@@ -66438,6 +66436,7 @@ www.bangbenjiaju.com:443
 www.bathandbodyworks.co.th:443#TH
 www.bis.gov:443
 www.bitkub.com:443#TH
+www.blibli.com:443
 www.broadcom.com:443
 www.bumrungrad.com:443#TH
 www.buy123.com.tw:443#TW
@@ -66448,11 +66447,9 @@ www.com.tw:443
 www.dbs.com:443#SG
 www.decathlon.com:443
 www.deepl.com:443
-www.dentoncounty.gov:443
 www.doordash.com:443
 www.emerson.com:443
 www.fastsoso.cn:443
-www.funko.com:443
 www.giannidelprete.it:443
 www.gov.se:443
 www.hongkongairport.com:443
@@ -66501,7 +66498,6 @@ www.vastnovel.com:443
 www.vexere.com:443#VN
 www.victoriassecretbeauty.co.th:443#TH
 www.visa.cn:443
-www.vmware.com:443
 www.wilshire.com:443
 www.wto.org:443
 www.xiaoshuofen.com:443
@@ -67968,7 +67964,6 @@ ywz1.com:443
 ywzhenxin.com:443
 ywzjb.com:443
 yx-ski.com:443
-yx.cf.090227.xyz:443
 yxcju.com:443
 yxiw-yno.online:443
 yxmin.com:443
