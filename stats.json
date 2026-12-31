@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2026-12-31_18:49",
-  "ipv4_unique": 1689,
-  "ipv6_unique": 70,
+  "updated_at_beijing": "2027-01-01_02:42",
+  "ipv4_unique": 1654,
+  "ipv6_unique": 67,
   "domains_unique": 68661,
-  "all_total": 70420,
+  "all_total": 70382,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -30,55 +30,54 @@
   "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
-    "AE": 1,
     "AT": 11,
     "AU": 10,
     "BR": 5,
-    "CA": 11,
-    "CH": 10,
+    "CA": 10,
+    "CH": 11,
     "CN": 2,
-    "DE": 84,
-    "DK": 12,
-    "ES": 11,
-    "FI": 12,
-    "FR": 10,
-    "GB": 18,
-    "HK": 105,
+    "DE": 86,
+    "DK": 10,
+    "ES": 10,
+    "FI": 15,
+    "FR": 16,
+    "GB": 21,
+    "HK": 103,
     "IE": 5,
-    "IN": 18,
+    "IN": 15,
     "IT": 10,
-    "JP": 141,
-    "KR": 75,
+    "JP": 137,
+    "KR": 74,
     "KZ": 10,
-    "MY": 12,
-    "NL": 43,
-    "NO": 2,
+    "MY": 11,
+    "NL": 41,
+    "NO": 1,
     "PH": 1,
-    "PL": 12,
-    "RU": 13,
-    "SE": 10,
-    "SG": 222,
+    "PL": 11,
+    "RU": 16,
+    "SE": 11,
+    "SG": 226,
     "TH": 4,
     "TR": 10,
-    "TW": 36,
-    "US": 327,
+    "TW": 33,
+    "US": 313,
     "VN": 3
   },
-  "sources_ok": 131,
+  "sources_ok": 129,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 99
+        "ipv4": 98
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 40
+        "ipv6": 41
       }
     },
     "Uouin": {
@@ -131,17 +130,13 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": true,
-      "found": {
-        "ipv4": 6
-      }
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": true,
-      "found": {
-        "ipv6": 6
-      }
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -319,14 +314,14 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/xinyitang3/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 14
+        "ipv4": 16
       }
     },
     "bestcf-zhixuan": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/zhixuanwang/ipv4-onlyip.txt",
       "ok": true,
       "found": {
-        "ipv4": 1
+        "ipv4": 2
       }
     },
     "bestcf-entryip": {
@@ -348,7 +343,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/Cfxyz.txt",
       "ok": true,
       "found": {
-        "ipv4": 3
+        "ipv4": 4
       }
     },
     "bestcf-gslege-US@US": {
@@ -489,7 +484,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/all.txt",
       "ok": true,
       "found": {
-        "ipv4": 70
+        "ipv4": 66
       }
     },
     "bestcf-tiancheng3": {
@@ -517,7 +512,7 @@
       "url": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/best_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 27
+        "ipv4": 4
       }
     },
     "LZ-telecom": {
@@ -531,7 +526,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 10
+        "ipv4": 6
       }
     },
     "Yuanxiawan": {
@@ -774,7 +769,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/mini.txt",
       "ok": true,
       "found": {
-        "ipv4": 37
+        "ipv4": 36
       }
     },
     "bestcf-tiancheng2-HK@HK": {
@@ -816,7 +811,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix2.txt",
       "ok": true,
       "found": {
-        "ipv4": 411
+        "ipv4": 414
       }
     },
     "bestcf-warp-masque-443": {
