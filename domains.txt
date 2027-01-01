@@ -1,4 +1,4 @@
-domain.list.updated.at#Upd2027-01-02_00:45
+domain.list.updated.at#Upd2027-01-02_06:43
 0-0-game.com:443
 0-0.pro:443
 0-en.net:443
@@ -6224,6 +6224,7 @@ azscore.es:443
 azscore.id:443
 azseries.org:443
 azubiyo.de:443
+azul.com:443
 azulemex.com:443
 azulesportes.com.br:443
 azulguide.com:443
@@ -12043,6 +12044,8 @@ cf.090227.xyz:443
 cf.130519.xyz:443
 cf.3666888.xyz:443
 cf.468123.xyz:443
+cf.777791.xyz:443
+cf.877771.xyz:443
 cf.877774.xyz:443
 cf.cf.3666888.xyz:443
 cf.com:443
@@ -12053,10 +12056,9 @@ cf.legspcpd.top:443
 cf.mubaiovo.top:443
 cf.qq.ms:443
 cf.tencentapp.cn:443
-cf.v8.longsays.com:443
 cf.xreak.top:443
 cf1s.cf.3666888.xyz:443
-cf78z1.cf.090227.xyz:443
+cf78z1.yx.cf.090227.xyz:443
 cfaebooks.com:443
 cfah.org:443
 cfany.org:443
@@ -12067,7 +12069,6 @@ cfi-dev.tech:443
 cfi.trade:443
 cfif.org:443
 cfindustries.com:443
-cfip-avg.stoeaves.us.ci:443
 cfip-ct.stoeaves.us.ci:443
 cfm.co.nz:443
 cfm.com.pe:443
@@ -12503,6 +12504,7 @@ chimpone.com:443
 chimpout.com:443
 chimuadventures.com:443
 china-admissions.com:443
+china-mobile.cname.cloudflare.468123.xyz:443
 china-silicon-alloy.com:443
 china-steel-pipe.com:443
 china-telecom.cname.cloudflare.468123.xyz:443
@@ -12552,6 +12554,7 @@ chinesemov.com:443
 chineseporn.asia:443
 chinesesmartwatches.com:443
 chinmounts.com:443
+chinwa.cf.090227.xyz:443
 chip-chip.com:443
 chip-components.com:443
 chip-inventory.com:443
@@ -14227,6 +14230,7 @@ consorziobaias.com:443
 constantcaretechnology.com:443
 constiintaortodoxa.ro:443
 constitutingamerica.org:443
+constitution.congress.gov:443
 construct101.com:443
 constructfocus.com:443
 constructiondive.com:443
@@ -15194,6 +15198,7 @@ cswca.org:443
 csymerchhaven.com:443
 csyvinylstore.com:443
 csyx.xyz:443
+ct.090227.xyz:443
 ct.877774.xyz:443
 ct.cloudflare.byoip.top:443
 ct.com:443
@@ -16520,7 +16525,6 @@ delraybeach.com:443
 delt.io:443
 delta-wiki.win:443
 delta.kim:443
-delta68.cf.090227.xyz:443
 deltaacdrives.com:443
 deltacomputer.com:443
 deltaconnected.com:443
@@ -30090,6 +30094,7 @@ ijrpr.com:443
 ika.xyz:443
 ikamper.com:443
 ikanbot.com:443
+ikankeji.com:443
 ikaraoke.cz:443
 ikaria.com.tr:443
 ikcij.com:443
@@ -31248,7 +31253,6 @@ ip.classname:443
 ip.gs:443
 ip.guide:443
 ip.network:443
-ip.skk.moe:443
 ip.textcontent:443
 ip234.in:443
 ipackagingbox.com:443
@@ -33290,7 +33294,6 @@ kinook.com:443
 kinootziv.com:443
 kinozal.guru:443
 kinozal.me:443
-kinsta.com:443
 kiora.co.nz:443
 kipa.co.il:443
 kipalohadamesmode.nl:443
@@ -36107,6 +36110,7 @@ maikadaughters.com:443
 mail-archive.com:443
 mail-signatures.com:443
 mail.gw:443
+mail.notion.com:443
 mail.td:443
 mail.tm:443
 mailbanger.com:443
@@ -42266,7 +42270,6 @@ nova.cz:443
 nova.fr:443
 nova.rs:443
 nova.xyz:443
-nova21.cf.090227.xyz:443
 novabookmarks.win:443
 novabox.site:443
 novabrasilfm.com.br:443
@@ -47704,6 +47707,7 @@ prixa.net:443
 prixacdn.net:443
 prixz.com:443
 prizdo.com:443
+prizepicks.com:443
 prizeplay.com:443
 prn6.com:443
 prnews.io:443
@@ -47917,7 +47921,6 @@ promotextilien.de:443
 promotionalgifts.cn:443
 promova.com:443
 prompolit.info:443
-prompt.gzcrtw.com:443
 promptwatch.com:443
 promptwooh.com:443
 pron247.homes:443
@@ -57296,6 +57299,7 @@ taiwaniot.com.tw:443
 taiwanwire.com:443
 taiwanyello.com:443
 tajeercarrent.com:443
+tajikistan.mfa.gov.ua:443
 tajima-direct.com:443
 taka61.net:443
 takabet11.com:443
@@ -66432,24 +66436,25 @@ www.allianz.co.th:443#TH
 www.allianz.com:443
 www.allianz.com.my:443
 www.asda.com:443
+www.bangbenjiaju.com:443
 www.bathandbodyworks.co.th:443#TH
 www.bis.gov:443
 www.bitkub.com:443#TH
-www.blibli.com:443
 www.broadcom.com:443
 www.bumrungrad.com:443#TH
 www.buy123.com.tw:443#TW
 www.caritas.org.hk:443#HK
+www.carousell.sg:443
 www.cdzxdz.com:443
 www.com.tw:443
+www.crazygames.fr:443
 www.dbs.com:443#SG
 www.decathlon.com:443
 www.deepl.com:443
-www.dentoncounty.gov:443
+www.dg22.top:443
 www.doordash.com:443
 www.emerson.com:443
 www.fastsoso.cn:443
-www.funko.com:443
 www.giannidelprete.it:443
 www.gov.se:443
 www.hongkongairport.com:443
@@ -66462,7 +66467,6 @@ www.kingpower.com:443#TH
 www.kohler.co.id:443#ID
 www.lacoste.qa:443
 www.leics.police.uk:443
-www.mastervolt.com:443
 www.mc.js.cool:443
 www.mfyx.cn:443
 www.minorhotels.com:443#TH
@@ -67964,6 +67968,7 @@ ywz1.com:443
 ywzhenxin.com:443
 ywzjb.com:443
 yx-ski.com:443
+yx.cf.090227.xyz:443
 yxcju.com:443
 yxiw-yno.online:443
 yxmin.com:443

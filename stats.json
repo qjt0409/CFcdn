@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2027-01-02_00:45",
-  "ipv4_unique": 1663,
-  "ipv6_unique": 70,
-  "domains_unique": 68661,
-  "all_total": 70394,
+  "updated_at_beijing": "2027-01-02_06:43",
+  "ipv4_unique": 1659,
+  "ipv6_unique": 65,
+  "domains_unique": 68666,
+  "all_total": 70390,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -34,37 +34,37 @@
     "AT": 10,
     "AU": 10,
     "BR": 5,
-    "CA": 10,
-    "CH": 11,
+    "CA": 11,
+    "CH": 10,
     "CN": 2,
-    "DE": 87,
+    "DE": 91,
     "DK": 10,
     "ES": 10,
-    "FI": 15,
-    "FR": 16,
+    "FI": 13,
+    "FR": 11,
     "GB": 21,
-    "HK": 102,
+    "HK": 101,
     "IE": 5,
     "IN": 15,
     "IT": 10,
-    "JP": 137,
-    "KR": 74,
+    "JP": 136,
+    "KR": 72,
     "KZ": 10,
     "MY": 11,
-    "NL": 41,
+    "NL": 38,
     "NO": 1,
     "PH": 1,
     "PL": 11,
-    "RU": 16,
-    "SE": 11,
-    "SG": 225,
+    "RU": 13,
+    "SE": 12,
+    "SG": 227,
     "TH": 4,
-    "TR": 10,
-    "TW": 33,
-    "US": 312,
+    "TR": 11,
+    "TW": 30,
+    "US": 320,
     "VN": 3
   },
-  "sources_ok": 131,
+  "sources_ok": 129,
   "sources_total": 131,
   "sources": {
     "BestCFip-v4": {
@@ -92,7 +92,7 @@
       "url": "https://ip.164746.xyz",
       "ok": true,
       "found": {
-        "ipv4": 2,
+        "ipv4": 20,
         "domain": 1
       }
     },
@@ -131,17 +131,13 @@
     },
     "CMLiusss-ct": {
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": true,
-      "found": {
-        "ipv4": 6
-      }
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "CMLiusss-cmcc-v6": {
       "url": "https://addressesapi.090227.xyz/cmcc-ipv6",
-      "ok": true,
-      "found": {
-        "ipv6": 6
-      }
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "FaaS-CN": {
       "url": "https://raw.githubusercontent.com/xingpingcn/enhanced-FaaS-in-China/main/Cf.json",
@@ -319,14 +315,14 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/xinyitang3/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 16
+        "ipv4": 17
       }
     },
     "bestcf-zhixuan": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/zhixuanwang/ipv4-onlyip.txt",
       "ok": true,
       "found": {
-        "ipv4": 2
+        "ipv4": 1
       }
     },
     "bestcf-entryip": {
@@ -348,7 +344,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/gslege/Cfxyz.txt",
       "ok": true,
       "found": {
-        "ipv4": 4
+        "ipv4": 3
       }
     },
     "bestcf-gslege-US@US": {
@@ -439,7 +435,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/all.txt",
       "ok": true,
       "found": {
-        "ipv4": 72,
+        "ipv4": 66,
         "domain": 4
       }
     },
@@ -468,14 +464,14 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/kr.txt",
       "ok": true,
       "found": {
-        "ipv4": 12
+        "ipv4": 9
       }
     },
     "bestcf-tiancheng-TW@TW": {
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng/tw.txt",
       "ok": true,
       "found": {
-        "ipv4": 12
+        "ipv4": 9
       }
     },
     "bestcf-tiancheng-US@US": {
@@ -489,7 +485,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/all.txt",
       "ok": true,
       "found": {
-        "ipv4": 66
+        "ipv4": 68
       }
     },
     "bestcf-tiancheng3": {
@@ -517,7 +513,7 @@
       "url": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/best_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 4
+        "ipv4": 14
       }
     },
     "LZ-telecom": {
@@ -559,7 +555,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 6
+        "ipv4": 8
       }
     },
     "Ahang": {
@@ -774,7 +770,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/tiancheng2/mini.txt",
       "ok": true,
       "found": {
-        "ipv4": 36
+        "ipv4": 37
       }
     },
     "bestcf-tiancheng2-HK@HK": {
@@ -816,7 +812,7 @@
       "url": "https://raw.githubusercontent.com/free-nodes/bestcf/main/random-region/mix2.txt",
       "ok": true,
       "found": {
-        "ipv4": 414
+        "ipv4": 413
       }
     },
     "bestcf-warp-masque-443": {
