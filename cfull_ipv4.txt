@@ -1,4 +1,4 @@
-cfull.ipv4.list.updated.at#Upd2027-01-01_02:42
+cfull.ipv4.list.updated.at#Upd2027-01-01_08:31
 103.21.244.0:443
 103.22.200.0:443
 103.31.4.0:443
