@@ -1,9 +1,9 @@
 {
-  "updated_at_beijing": "2027-01-02_11:27",
-  "ipv4_unique": 1661,
-  "ipv6_unique": 69,
+  "updated_at_beijing": "2027-01-02_19:27",
+  "ipv4_unique": 1664,
+  "ipv6_unique": 71,
   "domains_unique": 68666,
-  "all_total": 70396,
+  "all_total": 70401,
   "proxy_ipv4_unique": 1029,
   "categories": {
     "ali": {
@@ -30,6 +30,7 @@
   "cidr_ipv4": 112,
   "cidr_ipv6": 103,
   "regions": {
+    "AE": 1,
     "AT": 10,
     "AU": 10,
     "BR": 5,
@@ -46,7 +47,7 @@
     "IE": 5,
     "IN": 15,
     "IT": 10,
-    "JP": 137,
+    "JP": 140,
     "KR": 72,
     "KZ": 10,
     "MY": 11,
@@ -60,7 +61,7 @@
     "TH": 4,
     "TR": 11,
     "TW": 30,
-    "US": 321,
+    "US": 326,
     "VN": 3
   },
   "sources_ok": 131,
@@ -70,14 +71,14 @@
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv4.txt",
       "ok": true,
       "found": {
-        "ipv4": 97
+        "ipv4": 107
       }
     },
     "BestCFip-v6": {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/main/ipv6.txt",
       "ok": true,
       "found": {
-        "ipv6": 40
+        "ipv6": 41
       }
     },
     "Uouin": {
@@ -530,7 +531,7 @@
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/main/ubest_ips.txt",
       "ok": true,
       "found": {
-        "ipv4": 6
+        "ipv4": 12
       }
     },
     "Yuanxiawan": {
@@ -558,7 +559,7 @@
       "url": "https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/main/data/ipapi.txt",
       "ok": true,
       "found": {
-        "ipv4": 10
+        "ipv4": 13
       }
     },
     "Ahang": {
